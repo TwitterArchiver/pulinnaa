@@ -1,7 +1,7 @@
 {
   "name": "hahahanasaki",
   "username": "@pulinnaa",
-  "bio": "18↓ DM⭕ 🗝️@pulinnakk",
+  "bio": "なにもない🗝️@pulinnakk",
   "location": "さきです",
   "link": "",
   "avatar": "avatar/avatar.jpg",
@@ -10,8 +10,8 @@
   "bio_entities": {
     "mentions": [
       {
-        "end": 20,
-        "start": 10,
+        "end": 17,
+        "start": 7,
         "username": "pulinnakk"
       }
     ]
