@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2113195372730593373",
+    "created_at": "2026-10-22T09:06:52.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T10:06:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113195372730593373"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1479082118",
+          "start": 3,
+          "username": "Nana67six"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113195372730593373",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112926625612648894",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nana67six: 80fo🎉我感覺這個很值得紀念 抽奖来了 最近发生的事情太难过伤心了所以来散播一些开心吧 一等奖：pr原粉10g 二等奖：橙普3盒 三等奖：5.2r三份 参与方式📷关注 转帖 评论 10.25 20:00开奖 反正就是我好喜歡妳們呀T3T"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2113195372730593373",
+        "created_at": "2026-10-22T09:06:52.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T10:06:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113195372730593373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1479082118",
+              "start": 3,
+              "username": "Nana67six"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113195372730593373",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112926625612648894",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nana67six: 80fo🎉我感覺這個很值得紀念 抽奖来了 最近发生的事情太难过伤心了所以来散播一些开心吧 一等奖：pr原粉10g 二等奖：橙普3盒 三等奖：5.2r三份 参与方式📷关注 转帖 评论 10.25 20:00开奖 反正就是我好喜歡妳們呀T3T"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479082118",
+        "conversation_id": "2112926625612648894",
+        "created_at": "2026-10-21T15:18:58.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:18:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112926625612648894"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112926625612648894",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1833,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 45,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "80fo🎉我感覺這個很值得紀念 抽奖来了 最近发生的事情太难过伤心了所以来散播一些开心吧 一等奖：pr原粉10g 二等奖：橙普3盒 三等奖：5.2r三份 参与方式📷关注 转帖 评论 10.25 20:00开奖 反正就是我好喜歡妳們呀T3T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2113195372730593373",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 239,
+          "like_count": 4098,
+          "listed_count": 2,
+          "media_count": 522,
+          "tweet_count": 3318
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:20:10.000Z",
+        "description": "药物重度依赖💊/自杀念头🩸/精神不太好会分裂🔪/前500fo都会回关/o过很多也算个行走的基围百科了不懂就问🚬/乱七八糟的东西/我大抵是把脑子o坏了",
+        "id": "1479082118",
+        "is_identity_verified": false,
+        "location": "58/88/188/888/1888",
+        "most_recent_tweet_id": "2113181017469235388",
+        "name": "麻烦/录硝（普瑞）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479082118/1789876330",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104225941899849729/HU8nSpPg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 144,
+          "like_count": 60,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 128
+        },
+        "url": "",
+        "username": "Nana67six",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

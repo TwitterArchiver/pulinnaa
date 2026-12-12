@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115048236226576384"
+      ],
+      "media_source_tweet_id": [
+        "2115048247115100654"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115049899394040113",
+    "created_at": "2026-10-27T11:56:06.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:56:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115049899394040113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1680146462213292033",
+          "start": 3,
+          "username": "doumaiNPS"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JDvXDftO9R",
+          "end": 99,
+          "expanded_url": "https://x.com/doumaiNPS/status/2115048247115100654/photo/1",
+          "media_key": "3_2115048236226576384",
+          "start": 76,
+          "url": "https://t.co/JDvXDftO9R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115049899394040113",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115048236226576384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115048247115100654",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @doumaiNPS: 不知不觉间本麦已经来到500fo了 那就顺便roll一期新品给大家尝一尝\n还是老样子 关注转发评论随机roll3t海螺！ https://t.co/JDvXDftO9R"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115048236226576384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVopKjMaAAAYv3D.jpg",
+        "width": 1408
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115048236226576384"
+          ],
+          "media_source_tweet_id": [
+            "2115048247115100654"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115049899394040113",
+        "created_at": "2026-10-27T11:56:06.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:56:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115049899394040113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1680146462213292033",
+              "start": 3,
+              "username": "doumaiNPS"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JDvXDftO9R",
+              "end": 99,
+              "expanded_url": "https://x.com/doumaiNPS/status/2115048247115100654/photo/1",
+              "media_key": "3_2115048236226576384",
+              "start": 76,
+              "url": "https://t.co/JDvXDftO9R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115049899394040113",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115048236226576384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115048247115100654",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @doumaiNPS: 不知不觉间本麦已经来到500fo了 那就顺便roll一期新品给大家尝一尝\n还是老样子 关注转发评论随机roll3t海螺！ https://t.co/JDvXDftO9R"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115048236226576384"
+          ]
+        },
+        "author_id": "1680146462213292033",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115048247115100654",
+        "created_at": "2026-10-27T11:49:32.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:49:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115048247115100654"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JDvXDftO9R",
+              "end": 84,
+              "expanded_url": "https://x.com/doumaiNPS/status/2115048247115100654/photo/1",
+              "media_key": "3_2115048236226576384",
+              "start": 61,
+              "url": "https://t.co/JDvXDftO9R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115048247115100654",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115048236226576384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "不知不觉间本麦已经来到500fo了 那就顺便roll一期新品给大家尝一尝\n还是老样子 关注转发评论随机roll3t海螺！ https://t.co/JDvXDftO9R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115049899394040113",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 238,
+          "like_count": 4100,
+          "listed_count": 2,
+          "media_count": 528,
+          "tweet_count": 3340
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T09:25:21.000Z",
+        "description": "兜麦实验室官方账号\n新合作伙伴：@99905230523aol\n早鸟预售群看这里：https://t.co/0Gmj1kdxej\n工作室如需合作请私聊！自称兜麦主动联系者均为假冒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 16,
+                "username": "99905230523aol"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+4WoUyThsz6MxO…",
+                "end": 64,
+                "expanded_url": "https://t.me/+4WoUyThsz6MxOTAx",
+                "start": 41,
+                "url": "https://t.co/0Gmj1kdxej"
+              }
+            ]
+          }
+        },
+        "id": "1680146462213292033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115048247115100654",
+        "name": "兜麦总部",
+        "pinned_tweet_id": "2115048247115100654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680146462213292033/1791140014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113256736190795776/BghuWcdd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 1,
+          "like_count": 54,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "doumaiNPS",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

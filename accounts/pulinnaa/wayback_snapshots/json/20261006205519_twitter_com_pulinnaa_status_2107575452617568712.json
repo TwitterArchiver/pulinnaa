@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107425048789495808"
+      ],
+      "media_source_tweet_id": [
+        "2107425060160250210"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2107575452617568712",
+    "created_at": "2026-10-06T20:55:19.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T21:55:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107575452617568712"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 70,
+          "start": 65,
+          "tag": "转发抽奖"
+        },
+        {
+          "end": 77,
+          "start": 71,
+          "tag": "疯狂星期四"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1854224109011664896",
+          "start": 3,
+          "username": "wakuseikan233"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1cdkeTrtTU",
+          "end": 101,
+          "expanded_url": "https://x.com/wakuseikan233/status/2107425060160250210/photo/1",
+          "media_key": "3_2107425048789495808",
+          "start": 78,
+          "url": "https://t.co/1cdkeTrtTU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107575452617568712",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107425048789495808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107425060160250210",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wakuseikan233: 庆祝一下1500fo开一个转发抽奖\n关注转发即可抽一份v我50餐\n（图是乱找的\n下周四开奖 #转发抽奖 #疯狂星期四 https://t.co/1cdkeTrtTU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1714,
+        "media_key": "3_2107425048789495808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8T6o_bsAAnJtP.jpg",
+        "width": 1288
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107425048789495808"
+          ],
+          "media_source_tweet_id": [
+            "2107425060160250210"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2107575452617568712",
+        "created_at": "2026-10-06T20:55:19.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T21:55:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107575452617568712"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 70,
+              "start": 65,
+              "tag": "转发抽奖"
+            },
+            {
+              "end": 77,
+              "start": 71,
+              "tag": "疯狂星期四"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1854224109011664896",
+              "start": 3,
+              "username": "wakuseikan233"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1cdkeTrtTU",
+              "end": 101,
+              "expanded_url": "https://x.com/wakuseikan233/status/2107425060160250210/photo/1",
+              "media_key": "3_2107425048789495808",
+              "start": 78,
+              "url": "https://t.co/1cdkeTrtTU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107575452617568712",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107425048789495808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107425060160250210",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wakuseikan233: 庆祝一下1500fo开一个转发抽奖\n关注转发即可抽一份v我50餐\n（图是乱找的\n下周四开奖 #转发抽奖 #疯狂星期四 https://t.co/1cdkeTrtTU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107425048789495808"
+          ]
+        },
+        "author_id": "1854224109011664896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2107425060160250210",
+        "created_at": "2026-10-06T10:57:43.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:57:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107425060160250210"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 46,
+              "tag": "转发抽奖"
+            },
+            {
+              "end": 58,
+              "start": 52,
+              "tag": "疯狂星期四"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1cdkeTrtTU",
+              "end": 82,
+              "expanded_url": "https://x.com/wakuseikan233/status/2107425060160250210/photo/1",
+              "media_key": "3_2107425048789495808",
+              "start": 59,
+              "url": "https://t.co/1cdkeTrtTU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107425060160250210",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107425048789495808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 700,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "庆祝一下1500fo开一个转发抽奖\n关注转发即可抽一份v我50餐\n（图是乱找的\n下周四开奖 #转发抽奖 #疯狂星期四 https://t.co/1cdkeTrtTU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2107575452617568712",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1332,
+          "following_count": 228,
+          "like_count": 4093,
+          "listed_count": 2,
+          "media_count": 511,
+          "tweet_count": 3255
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-06T18:07:41.000Z",
+        "description": "",
+        "id": "1854224109011664896",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2107561347907203134",
+        "name": "✨",
+        "pinned_tweet_id": "2103525469094384094",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854224109011664896/1789666772",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106138458431590401/DfR_IwGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 147,
+          "like_count": 1354,
+          "listed_count": 3,
+          "media_count": 19,
+          "tweet_count": 3540
+        },
+        "url": "",
+        "username": "wakuseikan233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119040696028176687",
+    "created_at": "2026-11-07T13:24:47.000Z",
+    "display_text_range": [
+      8,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:24:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119058483937267944"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2071617496344576000",
+          "start": 0,
+          "username": "Qrentw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119058483937267944",
+    "in_reply_to_user_id": "2071617496344576000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119040696028176687",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Qrentw 懵逼中是什么感觉，犯困犯傻吗🥹蹲一下调整完的效果…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119040696028176687",
+        "created_at": "2026-11-07T13:24:47.000Z",
+        "display_text_range": [
+          8,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:24:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119058483937267944"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2071617496344576000",
+              "start": 0,
+              "username": "Qrentw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119058483937267944",
+        "in_reply_to_user_id": "2071617496344576000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119040696028176687",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Qrentw 懵逼中是什么感觉，犯困犯傻吗🥹蹲一下调整完的效果…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071617496344576000",
+        "conversation_id": "2119040696028176687",
+        "created_at": "2026-11-07T12:14:06.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:14:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119040696028176687"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119040696028176687",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 114,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小 tips \n 我个人觉得新研发的内含中解离剂的成分会转化右美的强烈感变成舒缓致幻 暂售决定 40r/t \n我已亲身带给我身边四位亲友服用过 无一例外都得到了确实是有高致幻和高舒适感 但在过药效的 12h 后中有 10h 是懵逼中…感官大打折扣 ∑(O_O;)\n正在调整比例达到减少负面影响"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119058483937267944",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1376,
+          "following_count": 237,
+          "like_count": 4116,
+          "listed_count": 2,
+          "media_count": 549,
+          "tweet_count": 3448
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T15:32:05.000Z",
+        "description": "我是广州 QQ 18/173/48 \n无性别 前世@Qren863748\n🚪只需一个交换唾液的吻 𓏼ᐪ ᵕ ᐪ𓏼\n找到我🐧1790296197\n（有时候没开加速器来这里找我）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 25,
+                "username": "Qren863748"
+              }
+            ]
+          }
+        },
+        "id": "2071617496344576000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119055141278302698",
+        "name": "Qren（普瑞原粉出售",
+        "pinned_tweet_id": "2112161849072656450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071617496344576000/1794041085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098688827930116096/NCax3i7z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 327,
+          "following_count": 111,
+          "like_count": 209,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 165
+        },
+        "url": "",
+        "username": "Qrentw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120149358830288896",
+        "3_2120149358763241472"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120149367042797817",
+    "created_at": "2026-11-10T13:39:34.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T14:39:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120149367042797817"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 39,
+          "start": 33,
+          "tag": "超能力高校"
+        },
+        {
+          "end": 44,
+          "start": 40,
+          "tag": "パラ高"
+        },
+        {
+          "end": 48,
+          "start": 45,
+          "tag": "超高"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/J6RwVF94NC",
+          "end": 72,
+          "expanded_url": "https://x.com/pulinnaa/status/2120149367042797817/photo/1",
+          "media_key": "3_2120149358830288896",
+          "start": 49,
+          "url": "https://t.co/J6RwVF94NC"
+        },
+        {
+          "display_url": "pic.x.com/J6RwVF94NC",
+          "end": 72,
+          "expanded_url": "https://x.com/pulinnaa/status/2120149367042797817/photo/1",
+          "media_key": "3_2120149358763241472",
+          "start": 49,
+          "url": "https://t.co/J6RwVF94NC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120149367042797817",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120149358830288896"
+      },
+      {
+        "media_key": "3_2120149358763241472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不抱希望来这里推一下…想吃的可以带下单记录来跟我要群码！求助力…😭#超能力高校 #パラ高 #超高 https://t.co/J6RwVF94NC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120149358830288896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxIm9vaAAATHm5.jpg",
+        "width": 348
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120149358763241472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxIm9fa8AAFkev.jpg",
+        "width": 342
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120149358830288896",
+            "3_2120149358763241472"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120149367042797817",
+        "created_at": "2026-11-10T13:39:34.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120149367042797817"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 33,
+              "tag": "超能力高校"
+            },
+            {
+              "end": 44,
+              "start": 40,
+              "tag": "パラ高"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "超高"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/J6RwVF94NC",
+              "end": 72,
+              "expanded_url": "https://x.com/pulinnaa/status/2120149367042797817/photo/1",
+              "media_key": "3_2120149358830288896",
+              "start": 49,
+              "url": "https://t.co/J6RwVF94NC"
+            },
+            {
+              "display_url": "pic.x.com/J6RwVF94NC",
+              "end": 72,
+              "expanded_url": "https://x.com/pulinnaa/status/2120149367042797817/photo/1",
+              "media_key": "3_2120149358763241472",
+              "start": 49,
+              "url": "https://t.co/J6RwVF94NC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120149367042797817",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120149358830288896"
+          },
+          {
+            "media_key": "3_2120149358763241472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不抱希望来这里推一下…想吃的可以带下单记录来跟我要群码！求助力…😭#超能力高校 #パラ高 #超高 https://t.co/J6RwVF94NC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2120149367042797817",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1390,
+          "following_count": 245,
+          "like_count": 4125,
+          "listed_count": 2,
+          "media_count": 552,
+          "tweet_count": 3481
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

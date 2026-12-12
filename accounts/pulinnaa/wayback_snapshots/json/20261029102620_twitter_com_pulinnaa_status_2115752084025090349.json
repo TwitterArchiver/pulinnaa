@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2115752084025090349",
+    "created_at": "2026-10-29T10:26:20.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:26:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115752084025090349"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/playwww_jp/sta…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/playwww_jp/status/2113189947406680492",
+          "start": 10,
+          "url": "https://t.co/4QCaoZ4FdJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115752084025090349",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113189947406680492",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "疯狂水世界，启动！ https://t.co/4QCaoZ4FdJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2115752084025090349",
+        "created_at": "2026-10-29T10:26:20.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:26:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115752084025090349"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/playwww_jp/sta…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/playwww_jp/status/2113189947406680492",
+              "start": 10,
+              "url": "https://t.co/4QCaoZ4FdJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115752084025090349",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113189947406680492",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "疯狂水世界，启动！ https://t.co/4QCaoZ4FdJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071494441354043392",
+        "conversation_id": "2113189947406680492",
+        "created_at": "2026-10-22T08:45:19.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:45:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113189947406680492"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113189947406680492",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 174,
+          "impression_count": 5354714,
+          "like_count": 520,
+          "quote_count": 32,
+          "reply_count": 230,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "これ知ってるとバカおもろい！ \n波乱水世界"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115752084025090349",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 231,
+          "like_count": 4102,
+          "listed_count": 2,
+          "media_count": 533,
+          "tweet_count": 3362
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T07:28:28.000Z",
+        "description": "漂流から始まる海上拠点づくり!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "waterworld.onelink.me/rrby/hzxp6c3d",
+                "end": 23,
+                "expanded_url": "https://waterworld.onelink.me/rrby/hzxp6c3d",
+                "start": 0,
+                "url": "https://t.co/b1KIf9o5sv"
+              }
+            ]
+          }
+        },
+        "id": "2071494441354043392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115393647269294582",
+        "name": "【公式】波乱水世界│絶賛配信中🌊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071494441354043392/1786940760",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087740191452901376/jY-emgxj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 757,
+          "following_count": 4,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 23
+        },
+        "url": "https://t.co/b1KIf9o5sv",
+        "username": "playWWW_JP",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

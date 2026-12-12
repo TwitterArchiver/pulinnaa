@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2120202185246167126",
+    "created_at": "2026-11-10T17:38:58.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T18:38:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120209616110043550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1596794857179459584",
+          "start": 0,
+          "username": "1227uwu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120209616110043550",
+    "in_reply_to_user_id": "1596794857179459584",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120202185246167126",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1227uwu 我蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2120202185246167126",
+        "created_at": "2026-11-10T17:38:58.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T18:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120209616110043550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1596794857179459584",
+              "start": 0,
+              "username": "1227uwu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120209616110043550",
+        "in_reply_to_user_id": "1596794857179459584",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120202185246167126",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1227uwu 我蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596794857179459584",
+        "conversation_id": "2120202185246167126",
+        "created_at": "2026-11-10T17:09:27.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T18:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120202185246167126"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120202185246167126",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 188,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "转抽酸奶葡萄一份，非偏包半u\n会附赠一点普瑞，但是不可以联用(｡í ˰ ì｡)\n不抽主页什么都没有的三无小号\n主页没有od相关的也不抽，不折现\n11.20开\n转+关+评参与\n哇这个东西我真的买了好多……吃不完555"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2120209616110043550",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1390,
+          "following_count": 251,
+          "like_count": 4126,
+          "listed_count": 2,
+          "media_count": 552,
+          "tweet_count": 3490
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T09:15:49.000Z",
+        "description": "轻/轻羽｜bpd｜asd｜友跨｜自伤行为｜精神状态不是很良好｜直fo会查成分选择性回｜仅记录生活｜有需要可以陪你聊天不用钱｜只是按医嘱处方正常服药",
+        "id": "1596794857179459584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120202185246167126",
+        "name": "今天过得还好吗",
+        "pinned_tweet_id": "2117525357528236426",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596794857179459584/1775115230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1597873722852970498/Zq1iYwd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 165,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 598
+        },
+        "url": "",
+        "username": "1227uwu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

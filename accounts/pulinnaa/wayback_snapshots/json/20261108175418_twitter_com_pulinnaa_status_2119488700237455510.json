@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119346337510756553",
+    "created_at": "2026-11-08T17:54:18.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T18:54:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119488700237455510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1824740901559951360",
+          "start": 0,
+          "username": "ventrgg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119488700237455510",
+    "in_reply_to_user_id": "1824740901559951360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119346337510756553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ventrgg 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119346326072606720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWluQTmWQAA8ivZ.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119346337510756553",
+        "created_at": "2026-11-08T17:54:18.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T18:54:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119488700237455510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1824740901559951360",
+              "start": 0,
+              "username": "ventrgg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119488700237455510",
+        "in_reply_to_user_id": "1824740901559951360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119346337510756553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ventrgg 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119346326072606720"
+          ]
+        },
+        "author_id": "1824740901559951360",
+        "conversation_id": "2119346337510756553",
+        "created_at": "2026-11-08T08:28:37.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:28:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119346337510756553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3w87cVtzaS",
+              "end": 95,
+              "expanded_url": "https://x.com/ventrgg/status/2119346337510756553/photo/1",
+              "media_key": "3_2119346326072606720",
+              "start": 72,
+              "url": "https://t.co/3w87cVtzaS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119346337510756553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119346326072606720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4034,
+          "like_count": 134,
+          "quote_count": 0,
+          "reply_count": 101,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "抽一个人一盒普瑞自选\n可自选75mg（30片）/150mg（10片）\n电赞评论我明晚7点抽数字\n本人不卖药单纯抽奖感谢推上这么好的流量，爱你们 https://t.co/3w87cVtzaS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119488700237455510",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1383,
+          "following_count": 241,
+          "like_count": 4120,
+          "listed_count": 2,
+          "media_count": 551,
+          "tweet_count": 3457
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-17T09:31:57.000Z",
+        "description": "🚪89.64，用于建设祖国\n徐王之女爱割手☺️日中混血\n直fo都会回，不跟主页全是网黄的人互关😡",
+        "id": "1824740901559951360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119407918176977049",
+        "name": "溶ける8964",
+        "pinned_tweet_id": "2119032930639196599",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824740901559951360/1792846216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119020245319077888/LNanz_nA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 154,
+          "like_count": 13371,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 552
+        },
+        "url": "",
+        "username": "ventrgg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

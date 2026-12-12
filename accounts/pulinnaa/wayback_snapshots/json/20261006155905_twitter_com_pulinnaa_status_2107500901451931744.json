@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2107398631791972619",
+    "created_at": "2026-10-06T15:59:05.000Z",
+    "display_text_range": [
+      25,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T16:59:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107500901451931744"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2064420860421922816",
+          "start": 0,
+          "username": "JiangsuOD"
+        },
+        {
+          "end": 24,
+          "id": "2098794605223522304",
+          "start": 11,
+          "username": "cigsaferdrug"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107500901451931744",
+    "in_reply_to_user_id": "2064420860421922816",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107398631791972619",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JiangsuOD @cigsaferdrug 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2107398631791972619",
+        "created_at": "2026-10-06T15:59:05.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T16:59:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107500901451931744"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2064420860421922816",
+              "start": 0,
+              "username": "JiangsuOD"
+            },
+            {
+              "end": 24,
+              "id": "2098794605223522304",
+              "start": 11,
+              "username": "cigsaferdrug"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107500901451931744",
+        "in_reply_to_user_id": "2064420860421922816",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107398631791972619",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JiangsuOD @cigsaferdrug 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064420860421922816",
+        "conversation_id": "2107398631791972619",
+        "created_at": "2026-10-06T09:12:42.000Z",
+        "display_text_range": [
+          0,
+          197
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:12:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107398631791972619"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107398631791972619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1086,
+          "like_count": 49,
+          "quote_count": 1,
+          "reply_count": 38,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "庆祝 150fo\n进行一个抽如奖吧！要求是关注评论转帖点赞一条龙\n第一名：10USDT+（Allyl 80mg/iso 150mg/pr20g 任选） 邮费 1.5U（可直接抵扣从 10U 里面） 一人\n第二名：5U +（Allyl 30mg/iso60mg/pr15g 任选）不包邮 两人\n第三名：3U /Allyl 30mg/iso60mg/pr15g 任选 不包邮 三人\n试剂仅限科研使用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2107500901451931744",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1331,
+          "following_count": 228,
+          "like_count": 4092,
+          "listed_count": 2,
+          "media_count": 511,
+          "tweet_count": 3253
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T18:55:53.000Z",
+        "description": "小麦是小麦（1161/pr/酸奶葡萄/iso/Allyl）\n欢迎来小窝玩 https://t.co/nVg3tD3Rzm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/JiangsuXCMG",
+                "end": 60,
+                "expanded_url": "https://t.me/JiangsuXCMG",
+                "start": 37,
+                "url": "https://t.co/nVg3tD3Rzm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/odjiangsu",
+                "end": 23,
+                "expanded_url": "http://t.me/odjiangsu",
+                "start": 0,
+                "url": "https://t.co/xGyg7R9GoU"
+              }
+            ]
+          }
+        },
+        "id": "2064420860421922816",
+        "is_identity_verified": false,
+        "location": "云龙湖巨人观浮尸",
+        "most_recent_tweet_id": "2107445531782033642",
+        "name": "小麦（pr/1161/iso/allyl/酸奶葡萄在售）",
+        "pinned_tweet_id": "2103383680114950285",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064420860421922816/1782828583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064434295473831936/-S3RujVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 105,
+          "like_count": 377,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 65
+        },
+        "url": "https://t.co/xGyg7R9GoU",
+        "username": "JiangsuOD",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T15:27:38.000Z",
+        "description": "可以叫我小迴 任何群體全友好 \n查成分互fo\n前世@cigsafterdrug 互關尋回中\n🚪52/88 互fo不用\n只要幸福就好了，祝你幸福",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 25,
+                "username": "cigsafterdrug"
+              }
+            ]
+          }
+        },
+        "id": "2098794605223522304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107497646017667295",
+        "name": "urtoolateialreadydied",
+        "pinned_tweet_id": "2098807783781273721",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098794605223522304/1789227039",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098796185112965120/mGi3D7-v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 167,
+          "like_count": 4956,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 465
+        },
+        "url": "",
+        "username": "cigsaferdrug",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

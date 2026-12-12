@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2130720012239544435",
+    "created_at": "2026-12-09T17:43:32.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T18:43:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130720012239544435"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wang_xiaolou/s…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/wang_xiaolou/status/2130480870318616898",
+          "start": 8,
+          "url": "https://t.co/jGUjaQWxUo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130720012239544435",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130480870318616898",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "老子要被吓死了 https://t.co/jGUjaQWxUo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1304,
+        "media_key": "3_2130480661400326144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZD836-bEAALUcG.jpg",
+        "width": 1456
+      },
+      {
+        "duration_ms": 18692,
+        "height": 1280,
+        "media_key": "13_2130480781479010304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130480781479010304/img/1A50zr3cF51DWmz6.jpg",
+        "public_metrics": {
+          "view_count": 860819
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130480781479010304/vid/avc1/320x690/JGb1d_y9xIu0pbXh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130480781479010304/vid/avc1/480x1036/yx63jrdcNRi4EYzq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130480781479010304/vid/avc1/592x1280/Y9W96UcAZm2pNcll.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130480781479010304/pl/B2-AL2PykQJWBF3v.m3u8?v=cfc"
+          }
+        ],
+        "width": 592
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2130720012239544435",
+        "created_at": "2026-12-09T17:43:32.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:43:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130720012239544435"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wang_xiaolou/s…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/wang_xiaolou/status/2130480870318616898",
+              "start": 8,
+              "url": "https://t.co/jGUjaQWxUo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130720012239544435",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130480870318616898",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "老子要被吓死了 https://t.co/jGUjaQWxUo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130480661400326144",
+            "13_2130480781479010304"
+          ]
+        },
+        "author_id": "1434775696048476162",
+        "conversation_id": "2130480870318616898",
+        "created_at": "2026-12-09T01:53:16.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:53:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130480870318616898"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w5EvuxP6Jy",
+              "end": 48,
+              "expanded_url": "https://x.com/wang_xiaolou/status/2130480870318616898/video/1",
+              "media_key": "3_2130480661400326144",
+              "start": 25,
+              "url": "https://t.co/w5EvuxP6Jy"
+            },
+            {
+              "display_url": "pic.x.com/w5EvuxP6Jy",
+              "end": 48,
+              "expanded_url": "https://x.com/wang_xiaolou/status/2130480870318616898/video/2",
+              "media_key": "13_2130480781479010304",
+              "start": 25,
+              "url": "https://t.co/w5EvuxP6Jy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130480870318616898",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130480661400326144"
+          },
+          {
+            "media_key": "13_2130480781479010304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1661,
+          "impression_count": 1337711,
+          "like_count": 8717,
+          "quote_count": 108,
+          "reply_count": 377,
+          "retweet_count": 672
+        },
+        "reply_settings": "everyone",
+        "text": "看之前：能多有多有损公德？\n看之后：这他妈是啥？ https://t.co/w5EvuxP6Jy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2130720012239544435",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1418,
+          "following_count": 217,
+          "like_count": 4093,
+          "listed_count": 2,
+          "media_count": 547,
+          "tweet_count": 3263
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-06T07:09:23.000Z",
+        "description": "个人投研者｜AI × 美股 × Web3｜只筛选，不教育｜善良：利他不利己；聪明：利他又利己",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "peopleatlas.org",
+                "end": 23,
+                "expanded_url": "https://www.peopleatlas.org/",
+                "start": 0,
+                "url": "https://t.co/ffaZ0fzcfx"
+              }
+            ]
+          }
+        },
+        "id": "1434775696048476162",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2130664690527379870",
+        "name": "日拱一卒王小楼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1434775696048476162/1769212276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1988567900735877120/DKtV7mlY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33327,
+          "following_count": 4212,
+          "like_count": 27891,
+          "listed_count": 634,
+          "media_count": 4653,
+          "tweet_count": 48700
+        },
+        "url": "https://t.co/ffaZ0fzcfx",
+        "username": "wang_xiaolou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

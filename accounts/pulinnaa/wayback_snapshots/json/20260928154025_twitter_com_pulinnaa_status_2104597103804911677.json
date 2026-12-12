@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2104570985039249635",
+    "created_at": "2026-09-28T15:40:25.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T16:40:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104597103804911677"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1709438261922525184",
+          "start": 0,
+          "username": "nanmeng519"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104597103804911677",
+    "in_reply_to_user_id": "1709438261922525184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104595407389262327",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nanmeng519 我知道呀我说的b就是屏蔽的意思"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2104570985039249635",
+        "created_at": "2026-09-28T15:40:25.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T16:40:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104597103804911677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1709438261922525184",
+              "start": 0,
+              "username": "nanmeng519"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104597103804911677",
+        "in_reply_to_user_id": "1709438261922525184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104595407389262327",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nanmeng519 我知道呀我说的b就是屏蔽的意思"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1709438261922525184",
+        "conversation_id": "2104570985039249635",
+        "created_at": "2026-09-28T15:33:41.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T16:33:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104595407389262327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104595407389262327",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104570985039249635",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 因为他屏蔽你了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2104597103804911677",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1312,
+          "following_count": 217,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 507,
+          "tweet_count": 3213
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-04T05:20:23.000Z",
+        "description": "平等压榨发情上贡小狗，没有门槛的呀，只有短小肉虫需要上贡缴纳短小税而已啦，曝光帖大部分会在发布后六小时删除，收atm，有为小狗提供的群哦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+vzypvHXxpUUyY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+vzypvHXxpUUyYjg1",
+                "start": 0,
+                "url": "https://t.co/5yMYzabRei"
+              }
+            ]
+          }
+        },
+        "id": "1709438261922525184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104595407389262327",
+        "name": "楠梦梦♠",
+        "pinned_tweet_id": "2084919620209963248",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084904472363560960/thgBW5wg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205,
+          "following_count": 513,
+          "like_count": 150,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 391
+        },
+        "url": "https://t.co/5yMYzabRei",
+        "username": "nanmeng519",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

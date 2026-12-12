@@ -1,0 +1,479 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2130704277635260623",
+    "created_at": "2026-12-09T16:41:01.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T17:41:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130704277635260623"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/parako_officia…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/parako_official/status/2130622485586452798",
+          "start": 29,
+          "url": "https://t.co/ZHeKBrz57g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130704277635260623",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130622485586452798",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这期所有人都好可爱妈的想配平了啊啊啊啊啊啊每一个都好喜欢 https://t.co/ZHeKBrz57g"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 44833,
+        "height": 1080,
+        "media_key": "13_2130582886638297089",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130582886638297089/img/Ijw9oQk52lumyHHn.jpg",
+        "public_metrics": {
+          "view_count": 8180
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130582886638297089/vid/avc1/480x270/sf-SOwd9cjKNSGLo.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130582886638297089/vid/avc1/640x360/aTnefFMd_XSbYWP5.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130582886638297089/vid/avc1/1920x1080/FUbWyYCbAd3feFAT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130582886638297089/pl/ctSqscPYXRT-eL5u.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130582886638297089/vid/avc1/1280x720/kSs1n-Xr7ZC0S0KN.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2130704277635260623",
+        "created_at": "2026-12-09T16:41:01.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T17:41:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130704277635260623"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/parako_officia…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/parako_official/status/2130622485586452798",
+              "start": 29,
+              "url": "https://t.co/ZHeKBrz57g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130704277635260623",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130622485586452798",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这期所有人都好可爱妈的想配平了啊啊啊啊啊啊每一个都好喜欢 https://t.co/ZHeKBrz57g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130582886638297089"
+          ]
+        },
+        "author_id": "1524583811811401728",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2130622485586452798",
+        "created_at": "2026-12-09T11:16:00.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130622485586452798"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 18,
+              "tag": "パラ高消える教室編"
+            },
+            {
+              "end": 174,
+              "start": 166,
+              "tag": "パラ高ロープリ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I0d5w7nWQo",
+              "end": 203,
+              "expanded_url": "https://x.com/parako_official/status/2130622485586452798/video/1",
+              "media_key": "13_2130582886638297089",
+              "start": 180,
+              "url": "https://t.co/I0d5w7nWQo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130622485586452798",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2130582886638297089"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 193,
+          "impression_count": 25364,
+          "like_count": 1508,
+          "quote_count": 142,
+          "reply_count": 20,
+          "retweet_count": 409
+        },
+        "reply_settings": "everyone",
+        "text": "❦━━━━━━━━━━━━❦\n\n👣「#パラ高消える教室編」👣\n                 ブロマイド\n               イラスト公開\n\n❦━━━━━━━━━━━━❦\n\n『CASE FILE:PARANORMAL』\nブロマイドのイラストを動画でご紹介☕️\n\n🔍12/12(土) ラインナップ公開\n🔍12/24(木) #パラ高ロープリ 販売開始 https://t.co/I0d5w7nWQo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2130704277635260623",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1418,
+          "following_count": 217,
+          "like_count": 4091,
+          "listed_count": 2,
+          "media_count": 547,
+          "tweet_count": 3262
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-12T02:56:52.000Z",
+        "description": "ポンコツ異能力高校生たちの日常ショートアニメコント。だいたい毎日20時投稿。お問い合わせはparako@plott.tokyoまで。感想は #パラ高 /FAは #パラ高FA / #パラ高生徒紹介 も投稿中",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 74,
+                "start": 70,
+                "tag": "パラ高"
+              },
+              {
+                "end": 86,
+                "start": 80,
+                "tag": "パラ高FA"
+              },
+              {
+                "end": 97,
+                "start": 89,
+                "tag": "パラ高生徒紹介"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UC438N…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UC438NzuH3byhVc9KSXKc8ZA",
+                "start": 0,
+                "url": "https://t.co/YJCdalRWIF"
+              }
+            ]
+          }
+        },
+        "id": "1524583811811401728",
+        "is_identity_verified": false,
+        "location": "パラの丸町",
+        "most_recent_tweet_id": "2130622485586452798",
+        "name": "私立パラの丸高校",
+        "pinned_tweet_id": "2130622234276368606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1524583811811401728/1766575561",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003789248236077056/iFfzjiAu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67177,
+          "following_count": 33,
+          "like_count": 1879,
+          "listed_count": 105,
+          "media_count": 1043,
+          "tweet_count": 2026
+        },
+        "url": "https://t.co/YJCdalRWIF",
+        "username": "parako_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

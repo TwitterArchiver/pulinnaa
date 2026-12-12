@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2125797751825002713",
+    "created_at": "2026-11-26T04:56:13.000Z",
+    "display_text_range": [
+      15,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T05:56:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125815869976854618"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1311608169269923841",
+          "start": 0,
+          "username": "kemonomimiqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125815869976854618",
+    "in_reply_to_user_id": "1311608169269923841",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125807727670952253",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kemonomimiqwq 是reflem的！你可以识图一下，我是香港线下店买的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2125797751825002713",
+        "created_at": "2026-11-26T04:56:13.000Z",
+        "display_text_range": [
+          15,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:56:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125815869976854618"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1311608169269923841",
+              "start": 0,
+              "username": "kemonomimiqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125815869976854618",
+        "in_reply_to_user_id": "1311608169269923841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125807727670952253",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kemonomimiqwq 是reflem的！你可以识图一下，我是香港线下店买的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1311608169269923841",
+        "conversation_id": "2125797751825002713",
+        "created_at": "2026-11-26T04:23:52.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:23:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125807727670952253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125807727670952253",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125797751825002713",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 可以问问p1裤子吗🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2125815869976854618",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1411,
+          "following_count": 253,
+          "like_count": 4082,
+          "listed_count": 2,
+          "media_count": 544,
+          "tweet_count": 3296
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-01T10:05:45.000Z",
+        "description": "希望和善良的大家成为很好的朋友呢\n咱好朋友的中转站https://t.co/eu1aeqaEnw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "keda8.ai/kemomimi",
+                "end": 48,
+                "expanded_url": "http://keda8.ai/kemomimi",
+                "start": 25,
+                "url": "https://t.co/eu1aeqaEnw"
+              }
+            ]
+          }
+        },
+        "id": "1311608169269923841",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2125807727670952253",
+        "name": "神乐坂素桐🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2119343207284605329",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1311608169269923841/1740553468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050591608375300096/rN9OcqFJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8265,
+          "following_count": 883,
+          "like_count": 2421,
+          "listed_count": 10,
+          "media_count": 117,
+          "tweet_count": 1457
+        },
+        "url": "",
+        "username": "kemonomimiqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

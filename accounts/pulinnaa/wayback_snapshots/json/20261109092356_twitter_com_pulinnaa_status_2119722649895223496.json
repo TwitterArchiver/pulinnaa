@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119625857224658944"
+      ],
+      "media_source_tweet_id": [
+        "2119626382712193035"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119722649895223496",
+    "created_at": "2026-11-09T09:23:56.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T10:23:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119722649895223496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1879764732233891840",
+          "start": 3,
+          "username": "10UWINA8"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XIikHNbpis",
+          "end": 75,
+          "expanded_url": "https://x.com/10UWINA8/status/2119626382712193035/photo/1",
+          "media_key": "3_2119625857224658944",
+          "start": 52,
+          "url": "https://t.co/XIikHNbpis"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119722649895223496",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119625857224658944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 64
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119626382712193035",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @10UWINA8: 抽个LV钱包  要是能中的话当回馈市场了\n\n条件：关注我，一键三连这条推特 https://t.co/XIikHNbpis"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 224,
+        "media_key": "3_2119625857224658944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpsfKSb0AA3mCK.png",
+        "width": 389
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119625857224658944"
+          ],
+          "media_source_tweet_id": [
+            "2119626382712193035"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119722649895223496",
+        "created_at": "2026-11-09T09:23:56.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:23:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119722649895223496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1879764732233891840",
+              "start": 3,
+              "username": "10UWINA8"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XIikHNbpis",
+              "end": 75,
+              "expanded_url": "https://x.com/10UWINA8/status/2119626382712193035/photo/1",
+              "media_key": "3_2119625857224658944",
+              "start": 52,
+              "url": "https://t.co/XIikHNbpis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119722649895223496",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119625857224658944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119626382712193035",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @10UWINA8: 抽个LV钱包  要是能中的话当回馈市场了\n\n条件：关注我，一键三连这条推特 https://t.co/XIikHNbpis"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119625857224658944"
+          ]
+        },
+        "author_id": "1879764732233891840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119626382712193035",
+        "created_at": "2026-11-09T03:01:25.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:01:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119626382712193035"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XIikHNbpis",
+              "end": 61,
+              "expanded_url": "https://x.com/10UWINA8/status/2119626382712193035/photo/1",
+              "media_key": "3_2119625857224658944",
+              "start": 38,
+              "url": "https://t.co/XIikHNbpis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119626382712193035",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119625857224658944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4175,
+          "like_count": 83,
+          "quote_count": 2,
+          "reply_count": 70,
+          "retweet_count": 64
+        },
+        "reply_settings": "everyone",
+        "text": "抽个LV钱包  要是能中的话当回馈市场了\n\n条件：关注我，一键三连这条推特 https://t.co/XIikHNbpis"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119722649895223496",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1386,
+          "following_count": 244,
+          "like_count": 4123,
+          "listed_count": 2,
+          "media_count": 551,
+          "tweet_count": 3473
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-16T05:37:03.000Z",
+        "description": "兜里只剩10U，也要赚A8的男人！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hopp.bio/10uwina8",
+                "end": 23,
+                "expanded_url": "https://hopp.bio/10uwina8",
+                "start": 0,
+                "url": "https://t.co/Ch5HSHLfJZ"
+              }
+            ]
+          }
+        },
+        "id": "1879764732233891840",
+        "is_identity_verified": false,
+        "location": "Bradenton",
+        "most_recent_tweet_id": "2119706661476761857",
+        "name": "三海",
+        "pinned_tweet_id": "2119000395473457268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879764732233891840/1741139483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048255875245318144/Wjg0d_Nr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6547,
+          "following_count": 914,
+          "like_count": 8290,
+          "listed_count": 79,
+          "media_count": 1007,
+          "tweet_count": 7596
+        },
+        "url": "https://t.co/Ch5HSHLfJZ",
+        "username": "10UWINA8",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

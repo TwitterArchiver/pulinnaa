@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2123506489843126375",
+    "created_at": "2026-11-20T00:11:56.000Z",
+    "display_text_range": [
+      28,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T01:11:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123569999881339224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1805978078914723840",
+          "start": 0,
+          "username": "DogDie_three"
+        },
+        {
+          "end": 27,
+          "id": "2092680299796905984",
+          "start": 14,
+          "username": "xiaozhi_0801"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123569999881339224",
+    "in_reply_to_user_id": "1805978078914723840",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123506489843126375",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DogDie_three @xiaozhi_0801 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1330,
+        "media_key": "3_2123506457534468096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXg130-XEAALp3O.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2123506489843126375",
+        "created_at": "2026-11-20T00:11:56.000Z",
+        "display_text_range": [
+          28,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:11:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123569999881339224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1805978078914723840",
+              "start": 0,
+              "username": "DogDie_three"
+            },
+            {
+              "end": 27,
+              "id": "2092680299796905984",
+              "start": 14,
+              "username": "xiaozhi_0801"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123569999881339224",
+        "in_reply_to_user_id": "1805978078914723840",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123506489843126375",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DogDie_three @xiaozhi_0801 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123506457534468096"
+          ]
+        },
+        "author_id": "1805978078914723840",
+        "conversation_id": "2123506489843126375",
+        "created_at": "2026-11-19T19:59:34.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T20:59:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123506489843126375"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tbLI5tZ5nN",
+              "end": 86,
+              "expanded_url": "https://x.com/DogDie_three/status/2123506489843126375/photo/1",
+              "media_key": "3_2123506457534468096",
+              "start": 63,
+              "url": "https://t.co/tbLI5tZ5nN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123506489843126375",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123506457534468096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 444,
+          "like_count": 19,
+          "quote_count": 2,
+          "reply_count": 13,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "（内含抽奖）抽1盒ymp✖️2，12/24号12:00开奖\n小女孩互fo来！我太咕嘟了，可以互绘打游戏。\n欢迎大家互转互fo https://t.co/tbLI5tZ5nN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2123569999881339224",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 256,
+          "like_count": 4087,
+          "listed_count": 2,
+          "media_count": 563,
+          "tweet_count": 3542
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T14:55:14.000Z",
+        "description": "給我煙，給我藥\n💊 🩸 🎨｜同類互fo",
+        "id": "1805978078914723840",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2123509654462533974",
+        "name": "咽下我的衣冠冢",
+        "pinned_tweet_id": "2123509654462533974",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805978078914723840/1719413972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122500992348659712/0N4rTiC3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 413,
+          "like_count": 4307,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 1792
+        },
+        "url": "",
+        "username": "DogDie_three",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@89_ZzzHhhIii_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "89_ZzzHhhIii_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2118900326619390261/nay35KP8ZI",
+                "start": 0,
+                "url": "https://t.co/kWIQFwPQMR"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "这是我的群组可以聊天➡️",
+        "most_recent_tweet_id": "2123560663788527860",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2118179557354385758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 282,
+          "like_count": 2389,
+          "listed_count": 1,
+          "media_count": 104,
+          "tweet_count": 1853
+        },
+        "url": "https://t.co/kWIQFwPQMR",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

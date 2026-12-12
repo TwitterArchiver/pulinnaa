@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2115017770442330293",
+    "created_at": "2026-10-27T09:48:26.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T10:48:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115017770442330293"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fujiikazestaff…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/fujiikazestaff/status/2114648690774462621",
+          "start": 27,
+          "url": "https://t.co/Q27Mqd6OA6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115017770442330293",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114648690774462621",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不许…不许去高雄…ㅠㅠ 大陆人看不到台湾人也不许看😠 https://t.co/Q27Mqd6OA6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2115017770442330293",
+        "created_at": "2026-10-27T09:48:26.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:48:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115017770442330293"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fujiikazestaff…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/fujiikazestaff/status/2114648690774462621",
+              "start": 27,
+              "url": "https://t.co/Q27Mqd6OA6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115017770442330293",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114648690774462621",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不许…不许去高雄…ㅠㅠ 大陆人看不到台湾人也不许看😠 https://t.co/Q27Mqd6OA6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1111562353923940352",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1479197225737621507",
+              "name": "Fujii Kaze"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1479197225737621507",
+              "name": "Fujii Kaze"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1479197225737621507",
+              "name": "Fujii Kaze"
+            }
+          }
+        ],
+        "conversation_id": "2114648690774462621",
+        "created_at": "2026-10-26T09:21:50.000Z",
+        "display_text_range": [
+          0,
+          227
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T10:21:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114648690774462621"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "This will be the first Japan concert in two years, and the first tour in three and a half years.",
+              "display_url": "hehn.fujiikaze.com/pwt/en/",
+              "end": 227,
+              "expanded_url": "https://hehn.fujiikaze.com/pwt/en/",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2113793382128472064/Sdu-j4x8?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2113793382128472064/Sdu-j4x8?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 204,
+              "status": 200,
+              "title": "Fujii Kaze Prema World Tour | Pre: Prema Tour",
+              "unwound_url": "https://hehn.fujiikaze.com/pwt/en/",
+              "url": "https://t.co/NsNTHP9FR3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114648690774462621",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 545,
+          "impression_count": 374942,
+          "like_count": 6705,
+          "quote_count": 52,
+          "reply_count": 1,
+          "retweet_count": 748
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "【Notice to Prema World Tour Attendees】\n\nImportant information and guidelines for the upcoming shows have been posted on the website.\nPlease be sure to read them in advance so you’re all set for the show.\nhttps://t.co/NsNTHP9FR3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115017770442330293",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 238,
+          "like_count": 4101,
+          "listed_count": 2,
+          "media_count": 527,
+          "tweet_count": 3337
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-29T09:34:51.000Z",
+        "description": "This is Fujii Kaze's staff account. Fujii Kaze 3rd Album ‘Prema'🎧 https://t.co/FEH2bm9Lqb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "fujii-kaze.lnk.to/Prema",
+                "end": 89,
+                "expanded_url": "https://fujii-kaze.lnk.to/Prema",
+                "start": 66,
+                "url": "https://t.co/FEH2bm9Lqb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fujiikaze.com",
+                "end": 23,
+                "expanded_url": "http://fujiikaze.com",
+                "start": 0,
+                "url": "https://t.co/YnfK0Fuq3U"
+              }
+            ]
+          }
+        },
+        "id": "1111562353923940352",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115006256121512268",
+        "name": "Fujii Kaze Staff",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111562353923940352/1789646632",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933375801564803073/1n4jI73X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420025,
+          "following_count": 0,
+          "like_count": 5,
+          "listed_count": 1236,
+          "media_count": 652,
+          "tweet_count": 1577
+        },
+        "url": "https://t.co/YnfK0Fuq3U",
+        "username": "fujiikazestaff",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

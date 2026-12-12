@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119139383626604943",
+    "created_at": "2026-11-08T16:38:40.000Z",
+    "display_text_range": [
+      21,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T17:38:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119469665042964698"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2077296507787587584",
+          "start": 0,
+          "username": "Alisssssszs"
+        },
+        {
+          "end": 20,
+          "id": "2092517131552423936",
+          "start": 13,
+          "username": "MT7276"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119469665042964698",
+    "in_reply_to_user_id": "2077296507787587584",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119139383626604943",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Alisssssszs @MT7276 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 626,
+        "media_key": "3_2119139375183486976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWiyCLda4AAxHzr.jpg",
+        "width": 826
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119139383626604943",
+        "created_at": "2026-11-08T16:38:40.000Z",
+        "display_text_range": [
+          21,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119469665042964698"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2077296507787587584",
+              "start": 0,
+              "username": "Alisssssszs"
+            },
+            {
+              "end": 20,
+              "id": "2092517131552423936",
+              "start": 13,
+              "username": "MT7276"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119469665042964698",
+        "in_reply_to_user_id": "2077296507787587584",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119139383626604943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Alisssssszs @MT7276 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119139375183486976"
+          ]
+        },
+        "author_id": "2077296507787587584",
+        "conversation_id": "2119139383626604943",
+        "created_at": "2026-11-07T18:46:15.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T19:46:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119139383626604943"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VpiM8NVc8q",
+              "end": 98,
+              "expanded_url": "https://x.com/Alisssssszs/status/2119139383626604943/photo/1",
+              "media_key": "3_2119139375183486976",
+              "start": 75,
+              "url": "https://t.co/VpiM8NVc8q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119139383626604943",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119139375183486976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3595,
+          "like_count": 80,
+          "quote_count": 0,
+          "reply_count": 107,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "100fo了我好爱你们呜呜 来x好辛福\n抽两个一等奖30r\n三个二等奖20r\n三个三等奖10r\n对不起我真的很穷关注在这条评论就行\n下周一晚十点开奖 https://t.co/VpiM8NVc8q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119469665042964698",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1383,
+          "following_count": 241,
+          "like_count": 4119,
+          "listed_count": 2,
+          "media_count": 551,
+          "tweet_count": 3454
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-15T07:38:53.000Z",
+        "description": "超光速粒子小鼠2.0｜inxp｜严重社交障碍｜喜欢小猫｜夜间出没｜163/52｜💊｜匿名提问⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/aliszzz72073",
+                "end": 23,
+                "expanded_url": "https://ngl.link/aliszzz72073",
+                "start": 0,
+                "url": "https://t.co/vpgr41nm7S"
+              }
+            ]
+          }
+        },
+        "id": "2077296507787587584",
+        "is_identity_verified": false,
+        "location": "世界外面",
+        "most_recent_tweet_id": "2119463869311766724",
+        "name": "超级爱丽鼠",
+        "pinned_tweet_id": "2099529471925932104",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077296507787587584/1790791321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091997745745960960/1llU3BfZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 307,
+          "like_count": 327,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 273
+        },
+        "url": "https://t.co/vpgr41nm7S",
+        "username": "Alisssssszs",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T07:43:46.000Z",
+        "description": "=mt/💊🩸🚬🍺/enby/友所有人/同类回fo\nTouHou/音游/亚文化/🐱\n重抑/中焦/osdd-1b/双相\nhttps://t.co/6gBhlfU4Bv\n🚧简介施工中🚧",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mt17276",
+                "end": 81,
+                "expanded_url": "https://ngl.link/mt17276",
+                "start": 58,
+                "url": "https://t.co/6gBhlfU4Bv"
+              }
+            ]
+          }
+        },
+        "id": "2092517131552423936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119425246516441372",
+        "name": "MT",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092519007610118145/cevOQhIq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 543,
+          "following_count": 550,
+          "like_count": 27401,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 2563
+        },
+        "url": "",
+        "username": "MT7276",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

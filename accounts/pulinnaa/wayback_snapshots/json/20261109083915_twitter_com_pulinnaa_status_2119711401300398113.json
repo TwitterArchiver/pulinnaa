@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119711401300398113",
+    "created_at": "2026-11-09T08:39:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:39:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119711401300398113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2092680299796905984",
+          "start": 3,
+          "username": "xiaozhi_0801"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119711401300398113",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119656819597676905",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaozhi_0801: †抽抽抽抽抽抽奖贴†\n500fo啦…感谢一路陪伴的你们🥺\n💙一等奖平壤槟榔原粉400mg*10\n❄️二等奖LGBT+小饰品（如图）\n🎶三等奖小滞的无偿一张（dm告诉我要求）\n邮费需自理www抱歉啦生活比较拮据\n参与条件关转评（微查成分）\n11…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2119656807820140544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqIouPboAAgCCA.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119711401300398113",
+        "created_at": "2026-11-09T08:39:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:39:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119711401300398113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2092680299796905984",
+              "start": 3,
+              "username": "xiaozhi_0801"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119711401300398113",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119656819597676905",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaozhi_0801: †抽抽抽抽抽抽奖贴†\n500fo啦…感谢一路陪伴的你们🥺\n💙一等奖平壤槟榔原粉400mg*10\n❄️二等奖LGBT+小饰品（如图）\n🎶三等奖小滞的无偿一张（dm告诉我要求）\n邮费需自理www抱歉啦生活比较拮据\n参与条件关转评（微查成分）\n11…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119656807820140544"
+          ]
+        },
+        "author_id": "2092680299796905984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2119656819597676905",
+        "created_at": "2026-11-09T05:02:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:02:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119656819597676905"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fmGb8AYyNb",
+              "end": 164,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2119656819597676905/photo/1",
+              "media_key": "3_2119656807820140544",
+              "start": 141,
+              "url": "https://t.co/fmGb8AYyNb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119656819597676905",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119656807820140544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 944,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 28,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "†抽抽抽抽抽抽奖贴†\n500fo啦…感谢一路陪伴的你们🥺\n💙一等奖平壤槟榔原粉400mg*10\n❄️二等奖LGBT+小饰品（如图）\n🎶三等奖小滞的无偿一张（dm告诉我要求）\n邮费需自理www抱歉啦生活比较拮据\n参与条件关转评（微查成分）\n11.11日开奖←这是拉普兰德的生日哦！！ https://t.co/fmGb8AYyNb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119711401300398113",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 242,
+          "like_count": 4119,
+          "listed_count": 2,
+          "media_count": 551,
+          "tweet_count": 3461
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@89_ZzzHhhIii_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "89_ZzzHhhIii_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2118900326619390261/nay35KP8ZI",
+                "start": 0,
+                "url": "https://t.co/kWIQFwPQMR"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "牆內聯繫請過🚪5.2",
+        "most_recent_tweet_id": "2119701096641999062",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2118179557354385758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 255,
+          "like_count": 1926,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 1456
+        },
+        "url": "https://t.co/kWIQFwPQMR",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

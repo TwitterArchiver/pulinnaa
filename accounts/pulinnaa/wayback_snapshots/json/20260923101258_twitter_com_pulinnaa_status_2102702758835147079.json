@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2102671930423914937",
+    "created_at": "2026-09-23T10:12:58.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T11:12:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102702758835147079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2061382670136082432",
+          "start": 0,
+          "username": "jiujiushijing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102702758835147079",
+    "in_reply_to_user_id": "2061382670136082432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102671930423914937",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiujiushijing 贱货私信"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2102671930423914937",
+        "created_at": "2026-09-23T10:12:58.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T11:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102702758835147079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2061382670136082432",
+              "start": 0,
+              "username": "jiujiushijing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102702758835147079",
+        "in_reply_to_user_id": "2061382670136082432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102671930423914937",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiujiushijing 贱货私信"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061382670136082432",
+        "conversation_id": "2102671930423914937",
+        "created_at": "2026-09-23T08:10:28.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T09:10:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102671930423914937"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 4,
+              "tag": "atm"
+            },
+            {
+              "end": 13,
+              "start": 9,
+              "tag": "提款机"
+            },
+            {
+              "end": 17,
+              "start": 14,
+              "tag": "贡奴"
+            },
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "炸金"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102671930423914937",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 138,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想上贡…#atm #提款机 #贡奴 #炸金"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2102702758835147079",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1293,
+          "following_count": 215,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 504,
+          "tweet_count": 3193
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T09:42:09.000Z",
+        "description": "4i/男娘    布置任务可私 Q1329925881 过🚪加 不定时接还在上学放假常在",
+        "id": "2061382670136082432",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2102683040778731699",
+        "name": "jlujlu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061382670136082432/1780421259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061862214269861888/z2ZwamKw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 58,
+          "like_count": 388,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 36
+        },
+        "url": "",
+        "username": "jiujiushijing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2120567783142629494",
+    "created_at": "2026-11-11T17:24:27.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T18:24:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120568347708489781"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2071617496344576000",
+          "start": 0,
+          "username": "Qrentw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120568347708489781",
+    "in_reply_to_user_id": "2071617496344576000",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120567783142629494",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Qrentw 我直接蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2120567783142629494",
+        "created_at": "2026-11-11T17:24:27.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:24:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120568347708489781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2071617496344576000",
+              "start": 0,
+              "username": "Qrentw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120568347708489781",
+        "in_reply_to_user_id": "2071617496344576000",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120567783142629494",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Qrentw 我直接蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071617496344576000",
+        "conversation_id": "2120567783142629494",
+        "created_at": "2026-11-11T17:22:12.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:22:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120567783142629494"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qrentw/status/…",
+              "end": 129,
+              "expanded_url": "https://twitter.com/qrentw/status/2120566592186851370",
+              "start": 106,
+              "url": "https://t.co/YSgukzVzmF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120567783142629494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120566592186851370",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "此帖子继续抽三位宝子服用 免 u \n北京新疆不敢发了🥲 规则依旧是赞转评 fo\n下单流程是 置顶赞赏码付款后备注🐧\n敏感问题不在墙内回复 想了解更多可以翻翻旧帖\n也欢迎私信问询以及和我探讨呀✧٩(ˊωˋ*)و✧ https://t.co/YSgukzVzmF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2120568347708489781",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1388,
+          "following_count": 252,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 553,
+          "tweet_count": 3498
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T15:32:05.000Z",
+        "description": "我是广州 QQ 18/173/48 \n无性别 前世@Qren863748\n迟疑 矛盾 反复咀嚼 犹豫 痛苦 \n🚪只需一个交换唾液的吻 𓏼ᐪ ᵕ ᐪ𓏼\n想了解那个的话可以从底部逐渐浏览我的帖子\n如有不懂尽管私信问询",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 25,
+                "username": "Qren863748"
+              }
+            ]
+          }
+        },
+        "id": "2071617496344576000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120567783142629494",
+        "name": "Qren",
+        "pinned_tweet_id": "2112161849072656450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071617496344576000/1794041085",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098688827930116096/NCax3i7z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 390,
+          "following_count": 144,
+          "like_count": 267,
+          "listed_count": 1,
+          "media_count": 31,
+          "tweet_count": 223
+        },
+        "url": "",
+        "username": "Qrentw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

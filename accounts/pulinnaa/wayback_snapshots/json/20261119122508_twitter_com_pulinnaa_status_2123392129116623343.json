@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2123389713969299584",
+    "created_at": "2026-11-19T12:25:08.000Z",
+    "display_text_range": [
+      11,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:25:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123392129116623343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1831577190770864128",
+          "start": 0,
+          "username": "ran__neco"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123392129116623343",
+    "in_reply_to_user_id": "1831577190770864128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123389713969299584",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ran__neco めっちゃ似合ってる！かわいいすぎ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1127,
+        "media_key": "3_2123389704729182209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfLr64awAEHS2W.jpg",
+        "width": 1352
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123389704762707969",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfLr7AaUAETNuZ.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123389704729194496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfLr64a8AA1A9H.jpg",
+        "width": 1538
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123389704724975616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfLr63akAA5FST.jpg",
+        "width": 1538
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2123389713969299584",
+        "created_at": "2026-11-19T12:25:08.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:25:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123392129116623343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1831577190770864128",
+              "start": 0,
+              "username": "ran__neco"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123392129116623343",
+        "in_reply_to_user_id": "1831577190770864128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123389713969299584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ran__neco めっちゃ似合ってる！かわいいすぎ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123389704729182209",
+            "3_2123389704762707969",
+            "3_2123389704729194496",
+            "3_2123389704724975616"
+          ]
+        },
+        "author_id": "1831577190770864128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Halloween for all years",
+              "id": "1301463450099482625",
+              "name": "Halloween "
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2123389713969299584",
+        "created_at": "2026-11-19T12:15:33.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:15:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123389713969299584"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 13,
+              "tag": "メイド"
+            },
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "地雷"
+            },
+            {
+              "end": 29,
+              "start": 23,
+              "tag": "自撮り界隈"
+            },
+            {
+              "end": 37,
+              "start": 31,
+              "tag": "ハロウィン"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EGz1O1bX5z",
+              "end": 61,
+              "expanded_url": "https://x.com/ran__neco/status/2123389713969299584/photo/1",
+              "media_key": "3_2123389704729182209",
+              "start": 38,
+              "url": "https://t.co/EGz1O1bX5z"
+            },
+            {
+              "display_url": "pic.x.com/EGz1O1bX5z",
+              "end": 61,
+              "expanded_url": "https://x.com/ran__neco/status/2123389713969299584/photo/2",
+              "media_key": "3_2123389704762707969",
+              "start": 38,
+              "url": "https://t.co/EGz1O1bX5z"
+            },
+            {
+              "display_url": "pic.x.com/EGz1O1bX5z",
+              "end": 61,
+              "expanded_url": "https://x.com/ran__neco/status/2123389713969299584/photo/3",
+              "media_key": "3_2123389704729194496",
+              "start": 38,
+              "url": "https://t.co/EGz1O1bX5z"
+            },
+            {
+              "display_url": "pic.x.com/EGz1O1bX5z",
+              "end": 61,
+              "expanded_url": "https://x.com/ran__neco/status/2123389713969299584/photo/4",
+              "media_key": "3_2123389704724975616",
+              "start": 38,
+              "url": "https://t.co/EGz1O1bX5z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123389713969299584",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123389704729182209"
+          },
+          {
+            "media_key": "3_2123389704762707969"
+          },
+          {
+            "media_key": "3_2123389704729194496"
+          },
+          {
+            "media_key": "3_2123389704724975616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "メイドもしてました。\n\n #メイド #地雷  #自撮り界隈  #ハロウィン https://t.co/EGz1O1bX5z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2123392129116623343",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1386,
+          "following_count": 254,
+          "like_count": 4085,
+          "listed_count": 2,
+          "media_count": 562,
+          "tweet_count": 3532
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-05T06:17:09.000Z",
+        "description": "09 ツイ消し常習犯 リア垢 天才 最強 存在しません",
+        "id": "1831577190770864128",
+        "is_identity_verified": false,
+        "location": "不安定になって精神崩壊❤︎꒷꒦",
+        "most_recent_tweet_id": "2123390096468787382",
+        "name": "ららん元キリスト教徒❕",
+        "pinned_tweet_id": "2027272437071782100",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1831577190770864128/1781943537",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107450112356343810/YiXu31fo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 191,
+          "like_count": 7136,
+          "listed_count": 1,
+          "media_count": 185,
+          "tweet_count": 4090
+        },
+        "url": "",
+        "username": "ran__neco",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

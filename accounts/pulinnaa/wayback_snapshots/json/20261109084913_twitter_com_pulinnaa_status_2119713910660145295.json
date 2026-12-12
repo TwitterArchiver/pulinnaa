@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119713910660145295",
+    "created_at": "2026-11-09T08:49:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T09:49:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119713910660145295"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1690565622227423232",
+          "start": 3,
+          "username": "dmorest0609"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119713910660145295",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119594991584710843",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dmorest0609: 没想到自己真的做到꒰১ ✧ 200fo ✧ ໒꒱了……！🥰\n那么按照约定来玩抽奖喵\n꒰১ ✧ PRIZE LIST ✧ ໒꒱\n特等奖：华立潮品官方任意舞萌周边（or折现60r，周边可任选总价值60r及以下数量组合）x1\n一等奖：疯狂星期四（50…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1626,
+        "media_key": "3_2119594978695577600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWpQZyzaAAAL9Bd.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119713910660145295",
+        "created_at": "2026-11-09T08:49:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T09:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119713910660145295"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1690565622227423232",
+              "start": 3,
+              "username": "dmorest0609"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119713910660145295",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119594991584710843",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dmorest0609: 没想到自己真的做到꒰১ ✧ 200fo ✧ ໒꒱了……！🥰\n那么按照约定来玩抽奖喵\n꒰১ ✧ PRIZE LIST ✧ ໒꒱\n特等奖：华立潮品官方任意舞萌周边（or折现60r，周边可任选总价值60r及以下数量组合）x1\n一等奖：疯狂星期四（50…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119594978695577600"
+          ]
+        },
+        "author_id": "1690565622227423232",
+        "conversation_id": "2119594991584710843",
+        "created_at": "2026-11-09T00:56:40.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T01:56:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119594991584710843"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1Pq3kIqIj9",
+              "end": 176,
+              "expanded_url": "https://x.com/dmorest0609/status/2119594991584710843/photo/1",
+              "media_key": "3_2119594978695577600",
+              "start": 153,
+              "url": "https://t.co/1Pq3kIqIj9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119594991584710843",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119594978695577600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 434,
+                "id": "1720665183188922368",
+                "start": 429,
+                "username": "grok"
+              }
+            ]
+          },
+          "text": "没想到自己真的做到꒰১ ✧ 200fo ✧ ໒꒱了……！🥰\n那么按照约定来玩抽奖喵\n꒰১ ✧ PRIZE LIST ✧ ໒꒱\n特等奖：华立潮品官方任意舞萌周边（or折现60r，周边可任选总价值60r及以下数量组合）x1\n一等奖：疯狂星期四（50r）x1\n二等奖：一杯指定霸王茶姬奶茶（or折现15r）x3\n三等奖：DMorest手写祝福x5（可指定中日英韩阿任意语言组合）\n涩涩（？）奖：指定本子番号让DM汉化x5\n额外奖，应葵老师要求设立：SISU英专生绝密笔记（？？）x1\n参与奖：和DM赛博贴贴！x∞\n꒰১ ✧ RULES ✧ ໒꒱\n关注+点赞即视为参与\n转推、评论分别可以附加100%额外权重，最高可在奖池中获得300%权重\n（评论需要3字及以上且非AI生成或运营账号）\n每人每账号最多同时可获得一份奖品（参与奖当然不算啦\n参与时限：2026-11-19 18:00（UTC+8）前\n开奖时间：2026-11-20 18:00（UTC+8）\n奖品将由@grok随机抽出，中奖者将通过私信告知详情，注意留意收信箱哦\n那么，就祝大家好运啦！╮(￣▽￣\"\")╭"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1818,
+          "like_count": 87,
+          "quote_count": 0,
+          "reply_count": 53,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "没想到自己真的做到꒰১ ✧ 200fo ✧ ໒꒱了……！🥰\n那么按照约定来玩抽奖喵\n꒰১ ✧ PRIZE LIST ✧ ໒꒱\n特等奖：华立潮品官方任意舞萌周边（or折现60r，周边可任选总价值60r及以下数量组合）x1\n一等奖：疯狂星期四（50r）x1\n二等奖：一杯指定霸王茶姬奶茶（or折现15r）x3 https://t.co/1Pq3kIqIj9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119713910660145295",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 243,
+          "like_count": 4120,
+          "listed_count": 2,
+          "media_count": 551,
+          "tweet_count": 3467
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-13T03:27:15.000Z",
+        "description": "🇨🇳🇬🇧🇯🇵 ←使用言語 🇦🇪🇰🇷←勉強中\n中国からの音ゲーマーです。みんなと仲良くして欲しい！\n// @supernovaArcaea 所属\n跨友好 | Trans friendly | 互fo希望\nPhigros(15.90), Arcaea(12.08), maimaiでらっくす(15103)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 52,
+                "username": "supernovaArcaea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "dmorest.github.io",
+                "end": 23,
+                "expanded_url": "http://dmorest.github.io",
+                "start": 0,
+                "url": "https://t.co/lopmDPBQk8"
+              }
+            ]
+          }
+        },
+        "id": "1690565622227423232",
+        "is_identity_verified": false,
+        "location": "半人馬座α",
+        "most_recent_tweet_id": "2119702430170730959",
+        "name": "DersuelsMorest",
+        "pinned_tweet_id": "2119594991584710843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690565622227423232/1775365430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1690566853834481664/ert988GJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 743,
+          "like_count": 16365,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 1485
+        },
+        "url": "https://t.co/lopmDPBQk8",
+        "username": "dmorest0609",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

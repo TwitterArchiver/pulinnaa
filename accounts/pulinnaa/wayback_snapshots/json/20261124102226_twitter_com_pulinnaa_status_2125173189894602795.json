@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2125156803239682248",
+    "created_at": "2026-11-24T10:22:26.000Z",
+    "display_text_range": [
+      10,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T11:22:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125173189894602795"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2094073603964956672",
+          "start": 0,
+          "username": "nanasgmi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125173189894602795",
+    "in_reply_to_user_id": "2094073603964956672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125168959599345843",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nanasgmi 哦坤谢谢你！我也是直接删掉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2125156803239682248",
+        "created_at": "2026-11-24T10:22:26.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T11:22:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125173189894602795"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2094073603964956672",
+              "start": 0,
+              "username": "nanasgmi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125173189894602795",
+        "in_reply_to_user_id": "2094073603964956672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125168959599345843",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nanasgmi 哦坤谢谢你！我也是直接删掉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2094073603964956672",
+        "conversation_id": "2125156803239682248",
+        "created_at": "2026-11-24T10:05:38.000Z",
+        "display_text_range": [
+          10,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T11:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125168959599345843"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125168959599345843",
+        "in_reply_to_user_id": "2094073603964956672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125168787934867879",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 就是 怕有人害你 还有暴露线下位置也不太好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2125173189894602795",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1415,
+          "following_count": 253,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 544,
+          "tweet_count": 3379
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-30T14:46:19.000Z",
+        "description": "🏳️‍⚧️ 随机记录transition日常\n数学 / 摇滚乐 / 文学 / 音游\n祝愿你永远幸福",
+        "id": "2094073603964956672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125172885413388593",
+        "name": "なな",
+        "pinned_tweet_id": "2094457212328640676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094073603964956672/1788102954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094077653196451840/jEnNUVpk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 93,
+          "like_count": 1678,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 174
+        },
+        "url": "",
+        "username": "nanasgmi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

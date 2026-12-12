@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2124056342713532823",
+    "created_at": "2026-11-21T17:22:04.000Z",
+    "display_text_range": [
+      9,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:22:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124191627518640301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1508399031789096965",
+          "start": 0,
+          "username": "Recxeno"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124191627518640301",
+    "in_reply_to_user_id": "1508399031789096965",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124062145424011505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Recxeno 啊真的假的。其实我之前一直不太了解地偶圈🥲这次看到招募抱着绝对会被刷下来的心情投了个报名表结果十分钟后人家就联系我让我尽快去签合同。救命"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2124056342713532823",
+        "created_at": "2026-11-21T17:22:04.000Z",
+        "display_text_range": [
+          9,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:22:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124191627518640301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1508399031789096965",
+              "start": 0,
+              "username": "Recxeno"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124191627518640301",
+        "in_reply_to_user_id": "1508399031789096965",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124062145424011505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Recxeno 啊真的假的。其实我之前一直不太了解地偶圈🥲这次看到招募抱着绝对会被刷下来的心情投了个报名表结果十分钟后人家就联系我让我尽快去签合同。救命"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1508399031789096965",
+        "conversation_id": "2124056342713532823",
+        "created_at": "2026-11-21T08:47:33.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:47:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124062145424011505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124062145424011505",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124056342713532823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 上海地偶好没意思啊，看过几次都没什么感觉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2124191627518640301",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1405,
+          "following_count": 257,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 563,
+          "tweet_count": 3560
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-28T11:02:27.000Z",
+        "description": "梦想是站在一切卷逼，做题蛆的反面手舞足蹈地笑看世界陷入混沌",
+        "id": "1508399031789096965",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124062145424011505",
+        "name": "Recx_°",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1508399031789096965/1728194965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1842809051530559488/6MR3dy08_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 358,
+          "like_count": 227,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 97
+        },
+        "url": "",
+        "username": "Recxeno",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

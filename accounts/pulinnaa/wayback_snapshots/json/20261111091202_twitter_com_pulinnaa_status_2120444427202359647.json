@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2120444427202359647",
+    "created_at": "2026-11-11T09:12:02.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T10:12:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120444427202359647"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1959844675592081408",
+          "start": 3,
+          "username": "KAmiiNA_TsuKM"
+        },
+        {
+          "end": 27,
+          "id": "232697044",
+          "start": 19,
+          "username": "0xyouyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120444427202359647",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 123
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120043755801891152",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KAmiiNA_TsuKM: @0xyouyu 我他妈甚至没有选择要不要翻译这段话的权利，因为我是中国人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2120444427202359647",
+        "created_at": "2026-11-11T09:12:02.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T10:12:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120444427202359647"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1959844675592081408",
+              "start": 3,
+              "username": "KAmiiNA_TsuKM"
+            },
+            {
+              "end": 27,
+              "id": "232697044",
+              "start": 19,
+              "username": "0xyouyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120444427202359647",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 123
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120043755801891152",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KAmiiNA_TsuKM: @0xyouyu 我他妈甚至没有选择要不要翻译这段话的权利，因为我是中国人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1959844675592081408",
+        "conversation_id": "2119767710561444156",
+        "created_at": "2026-11-10T06:39:54.000Z",
+        "display_text_range": [
+          9,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:39:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120043755801891152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "232697044",
+              "start": 0,
+              "username": "0xyouyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120043755801891152",
+        "in_reply_to_user_id": "232697044",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 185,
+          "impression_count": 184023,
+          "like_count": 8705,
+          "quote_count": 20,
+          "reply_count": 33,
+          "retweet_count": 123
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119767710561444156",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0xyouyu 我他妈甚至没有选择要不要翻译这段话的权利，因为我是中国人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2120444427202359647",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1389,
+          "following_count": 252,
+          "like_count": 4080,
+          "listed_count": 2,
+          "media_count": 553,
+          "tweet_count": 3494
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-25T05:06:17.000Z",
+        "description": "上伊那月见，赏月身姿如桔梗花般\n\nosu!mania&malody4k玩家，日英中三语皆可，韩语得靠翻译器\nsignicial 散装X段，malody V3十段，reform是屎除了单曲包以外我都不打\ndjmax和platina: :lab偶尔玩玩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "osu.ppy.sh/users/38414372",
+                "end": 23,
+                "expanded_url": "https://osu.ppy.sh/users/38414372",
+                "start": 0,
+                "url": "https://t.co/FF5W1fdVFh"
+              }
+            ]
+          }
+        },
+        "id": "1959844675592081408",
+        "is_identity_verified": false,
+        "location": "炎火村",
+        "most_recent_tweet_id": "2120167133720264719",
+        "name": "TsuKM",
+        "pinned_tweet_id": "2100222431206236218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959844675592081408/1793989087",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120037047327170560/TdVhR6MK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 527,
+          "like_count": 1685,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 994
+        },
+        "url": "https://t.co/FF5W1fdVFh",
+        "username": "KAmiiNA_TsuKM",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-01-01T00:21:56.000Z",
+        "description": "Web3 开发者，爱吃瓜，爱分享\n擅长脚本开发 / 工具构建 / 猎奇图文 / 两性知识\n不讨论政治，喜欢就点点关注，回关请私信",
+        "id": "232697044",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120431081606537698",
+        "name": "有鱼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/232697044/1750151215",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1911729950228389888/sJ6Ucam3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22023,
+          "following_count": 5559,
+          "like_count": 2875,
+          "listed_count": 33,
+          "media_count": 466,
+          "tweet_count": 2868
+        },
+        "url": "",
+        "username": "0xyouyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

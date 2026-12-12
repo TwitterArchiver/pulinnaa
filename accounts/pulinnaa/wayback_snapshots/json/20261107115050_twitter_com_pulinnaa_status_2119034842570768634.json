@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119034842570768634",
+    "created_at": "2026-11-07T11:50:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T12:50:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119034842570768634"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1822213745176932352",
+          "start": 3,
+          "username": "bai_and_zybc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119034842570768634",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118970997416296901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bai_and_zybc: 才过去7天已经500fo了嘛~\n小白在这里先感谢各位支持喵\n虽然中间发生了一点事情，谢谢各位关心，现在已经没事了哦~我跟我对象好好的呢！\n按之前说好的，咱要开启500fo大抽奖\n一等奖：联想激光脱毛仪一个\n二等奖：宜家一米鲨鲨*2\n三等奖：自…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2118970988893491200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWgY4zpa0AAaNZN.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119034842570768634",
+        "created_at": "2026-11-07T11:50:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T12:50:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119034842570768634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1822213745176932352",
+              "start": 3,
+              "username": "bai_and_zybc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119034842570768634",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118970997416296901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bai_and_zybc: 才过去7天已经500fo了嘛~\n小白在这里先感谢各位支持喵\n虽然中间发生了一点事情，谢谢各位关心，现在已经没事了哦~我跟我对象好好的呢！\n按之前说好的，咱要开启500fo大抽奖\n一等奖：联想激光脱毛仪一个\n二等奖：宜家一米鲨鲨*2\n三等奖：自…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118970988893491200"
+          ]
+        },
+        "author_id": "1822213745176932352",
+        "conversation_id": "2118970997416296901",
+        "created_at": "2026-11-07T07:37:09.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:37:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118970997416296901"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JGLRGC56WU",
+              "end": 177,
+              "expanded_url": "https://x.com/bai_and_zybc/status/2118970997416296901/photo/1",
+              "media_key": "3_2118970988893491200",
+              "start": 154,
+              "url": "https://t.co/JGLRGC56WU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118970997416296901",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118970988893491200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 19149,
+          "like_count": 96,
+          "quote_count": 0,
+          "reply_count": 66,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "才过去7天已经500fo了嘛~\n小白在这里先感谢各位支持喵\n虽然中间发生了一点事情，谢谢各位关心，现在已经没事了哦~我跟我对象好好的呢！\n按之前说好的，咱要开启500fo大抽奖\n一等奖：联想激光脱毛仪一个\n二等奖：宜家一米鲨鲨*2\n三等奖：自制的凝胶or任意二游小月卡一张*2\n以上奖励均可折现，下周开奖~ https://t.co/JGLRGC56WU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119034842570768634",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1376,
+          "following_count": 237,
+          "like_count": 4114,
+          "listed_count": 2,
+          "media_count": 548,
+          "tweet_count": 3443
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T10:09:55.000Z",
+        "description": "/神的出厂日期0708\n/175/不告诉你~\n/MTF🍥喵：小证含糖，ISFP，精分&双相\n/喜欢听歌，骑山地车，打羽毛球，偶尔玩玩蝴蝶刀...游戏全精通...\n/欢迎同类互fo喵~~\n/家长党&天赋党\n/前辈@DXM8964LXM\n/对象@ye_and_yae",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 105,
+                "username": "DXM8964LXM"
+              },
+              {
+                "end": 131,
+                "start": 120,
+                "username": "ye_and_yae"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ssjw20161010",
+                "end": 23,
+                "expanded_url": "https://t.me/ssjw20161010",
+                "start": 0,
+                "url": "https://t.co/LaP8IKXddF"
+              }
+            ]
+          }
+        },
+        "id": "1822213745176932352",
+        "is_identity_verified": false,
+        "location": "广东or河北",
+        "most_recent_tweet_id": "2119034809632829638",
+        "name": "樟羽木白_zybc🍥",
+        "pinned_tweet_id": "2098851790779527672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822213745176932352/1792595584",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093775656475582464/RRUQJBuL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 518,
+          "like_count": 8457,
+          "listed_count": 1,
+          "media_count": 214,
+          "tweet_count": 936
+        },
+        "url": "https://t.co/LaP8IKXddF",
+        "username": "bai_and_zybc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

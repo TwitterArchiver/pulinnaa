@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2114786439477199085",
+    "created_at": "2026-10-26T18:29:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T19:29:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114786439477199085"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2071687393888112640",
+          "start": 3,
+          "username": "yuu00u00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114786439477199085",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114585216736227721",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuu00u00: 大家好w这里优优🥰\n承蒙厚爱，这两天涨了一百多fo我很感动很惊讶开心，谢谢大家呢喵，所以我将开一个抽奖耍一耍：\n内含：一等奖 一人 18.88r\n二等奖 两人 8.88r\n三等奖 两人 可以获得我画的稿件一张（折现5.2）要求：关注我并转帖喵\n我会在…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1244,
+        "media_key": "3_2114585206296616960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViECqSbIAA8TvD.jpg",
+        "width": 1258
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2114786439477199085",
+        "created_at": "2026-10-26T18:29:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:29:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114786439477199085"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2071687393888112640",
+              "start": 3,
+              "username": "yuu00u00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114786439477199085",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114585216736227721",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuu00u00: 大家好w这里优优🥰\n承蒙厚爱，这两天涨了一百多fo我很感动很惊讶开心，谢谢大家呢喵，所以我将开一个抽奖耍一耍：\n内含：一等奖 一人 18.88r\n二等奖 两人 8.88r\n三等奖 两人 可以获得我画的稿件一张（折现5.2）要求：关注我并转帖喵\n我会在…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114585206296616960"
+          ]
+        },
+        "author_id": "2071687393888112640",
+        "conversation_id": "2114585216736227721",
+        "created_at": "2026-10-26T05:09:37.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:09:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114585216736227721"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cIknbkOaFO",
+              "end": 162,
+              "expanded_url": "https://x.com/yuu00u00/status/2114585216736227721/photo/1",
+              "media_key": "3_2114585206296616960",
+              "start": 139,
+              "url": "https://t.co/cIknbkOaFO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114585216736227721",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114585206296616960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4238,
+          "like_count": 109,
+          "quote_count": 0,
+          "reply_count": 78,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "大家好w这里优优🥰\n承蒙厚爱，这两天涨了一百多fo我很感动很惊讶开心，谢谢大家呢喵，所以我将开一个抽奖耍一耍：\n内含：一等奖 一人 18.88r\n二等奖 两人 8.88r\n三等奖 两人 可以获得我画的稿件一张（折现5.2）要求：关注我并转帖喵\n我会在后天（10.28）晚上开喵 https://t.co/cIknbkOaFO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2114786454144700852",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 238,
+          "like_count": 4101,
+          "listed_count": 2,
+          "media_count": 525,
+          "tweet_count": 3333
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T20:10:04.000Z",
+        "description": "直到死后的人生都给@mzmorz8964\n备用号：@fxzhd114514\n💊🚬🩸/绘画/oc一体机\n互fo私我，微查成分",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 9,
+                "username": "mzmorz8964"
+              },
+              {
+                "end": 37,
+                "start": 25,
+                "username": "fxzhd114514"
+              }
+            ]
+          }
+        },
+        "id": "2071687393888112640",
+        "is_identity_verified": false,
+        "location": "你身后",
+        "most_recent_tweet_id": "2114753486076461235",
+        "name": "优优yuu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071687393888112640/1792547438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100392911653556224/rwfMRr1y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 494,
+          "following_count": 260,
+          "like_count": 371,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 362
+        },
+        "url": "",
+        "username": "yuu00u00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

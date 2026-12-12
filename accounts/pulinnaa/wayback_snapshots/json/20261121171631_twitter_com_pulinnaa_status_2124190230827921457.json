@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2124056342713532823",
+    "created_at": "2026-11-21T17:16:31.000Z",
+    "display_text_range": [
+      16,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:16:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124190230827921457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1547098317435179008",
+          "start": 0,
+          "username": "qilunuojiaoshi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124190230827921457",
+    "in_reply_to_user_id": "1547098317435179008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124079900093272196",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qilunuojiaoshi 我打算处理一下这个账号把之前药物相关的都删掉。嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2124056342713532823",
+        "created_at": "2026-11-21T17:16:31.000Z",
+        "display_text_range": [
+          16,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:16:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124190230827921457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1547098317435179008",
+              "start": 0,
+              "username": "qilunuojiaoshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124190230827921457",
+        "in_reply_to_user_id": "1547098317435179008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124079900093272196",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qilunuojiaoshi 我打算处理一下这个账号把之前药物相关的都删掉。嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1547098317435179008",
+        "conversation_id": "2124056342713532823",
+        "created_at": "2026-11-21T09:58:06.000Z",
+        "display_text_range": [
+          10,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:58:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124079900093272196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124079900093272196",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124056342713532823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 没关系的呀，很多地偶也是有私人生活的嘛，如果实在担心我们就重新创一个账号吧，然后把老粉都带走"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2124190230827921457",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1405,
+          "following_count": 257,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 563,
+          "tweet_count": 3558
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-13T05:59:28.000Z",
+        "description": "香草香草香草\n我是男孩子呀\n有人想问我问题嘛https://t.co/toFTAm1FoH",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qilunuojiaoshi",
+                "end": 45,
+                "expanded_url": "https://ngl.link/qilunuojiaoshi",
+                "start": 22,
+                "url": "https://t.co/toFTAm1FoH"
+              }
+            ]
+          }
+        },
+        "id": "1547098317435179008",
+        "is_identity_verified": false,
+        "location": "浙江",
+        "most_recent_tweet_id": "2124181751140647080",
+        "name": "琪露诺的完美算数教室",
+        "pinned_tweet_id": "2115806452602343928",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1547099035307151366/VwSoPt34_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 775,
+          "like_count": 23199,
+          "listed_count": 1,
+          "media_count": 33,
+          "tweet_count": 3731
+        },
+        "url": "",
+        "username": "qilunuojiaoshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

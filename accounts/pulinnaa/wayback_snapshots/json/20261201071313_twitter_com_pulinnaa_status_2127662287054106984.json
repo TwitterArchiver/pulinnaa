@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2127662287054106984",
+    "created_at": "2026-12-01T07:13:13.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T08:13:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127662287054106984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1281787943472869377",
+          "start": 3,
+          "username": "paya_paya_kun"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127662287054106984",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2492
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127177587990708530",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @paya_paya_kun: 12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2127662287054106984",
+        "created_at": "2026-12-01T07:13:13.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:13:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127662287054106984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1281787943472869377",
+              "start": 3,
+              "username": "paya_paya_kun"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127662287054106984",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2492
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127177587990708530",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @paya_paya_kun: 12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1281787943472869377",
+        "conversation_id": "2127177587990708530",
+        "created_at": "2026-11-29T23:07:12.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T00:07:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127177587990708530"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127177587990708530",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 385,
+          "impression_count": 410250,
+          "like_count": 22801,
+          "quote_count": 191,
+          "reply_count": 63,
+          "retweet_count": 2492
+        },
+        "reply_settings": "everyone",
+        "text": "12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる\n12月は最高で幸せな月になる"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2127662287054106984",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1407,
+          "following_count": 217,
+          "like_count": 4086,
+          "listed_count": 2,
+          "media_count": 537,
+          "tweet_count": 3241
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-11T03:10:42.000Z",
+        "description": "防大→陸自→流浪の民です。清濁併せ呑むタイプです。【著書】陸上自衛隊ますらお日記/飯は食えるときに食っておく寝れるときは寝る/弱さを抱きしめて、生きていく/など お仕事の話や献本はお気軽にDMどうぞ。小説も書いてます。 note→https://t.co/ysRjrKsWJn",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "note.com/payapayakun",
+                "end": 138,
+                "expanded_url": "https://note.com/payapayakun",
+                "start": 115,
+                "url": "https://t.co/ysRjrKsWJn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/payapayakun/",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/payapayakun/",
+                "start": 0,
+                "url": "https://t.co/1o830XJtAD"
+              }
+            ]
+          }
+        },
+        "id": "1281787943472869377",
+        "is_identity_verified": false,
+        "location": "配信リンクはAmazon Associatesを含みます。",
+        "most_recent_tweet_id": "2127607466229997605",
+        "name": "ぱやぱやくん",
+        "pinned_tweet_id": "1800912903878713414",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1281787943472869377/1767075144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909819367845773313/WO5A0LAX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333680,
+          "following_count": 165,
+          "like_count": 62640,
+          "listed_count": 1585,
+          "media_count": 2065,
+          "tweet_count": 42926
+        },
+        "url": "https://t.co/1o830XJtAD",
+        "username": "paya_paya_kun",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

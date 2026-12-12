@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117611247231553537",
+        "3_2117611247206297600",
+        "3_2117611247202193408",
+        "3_2117611247223115776"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2117611283063382040",
+    "created_at": "2026-11-03T13:34:07.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T14:34:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117611283063382040"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BywCSdSQvx",
+          "end": 26,
+          "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+          "media_key": "3_2117611247231553537",
+          "start": 3,
+          "url": "https://t.co/BywCSdSQvx"
+        },
+        {
+          "display_url": "pic.x.com/BywCSdSQvx",
+          "end": 26,
+          "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+          "media_key": "3_2117611247206297600",
+          "start": 3,
+          "url": "https://t.co/BywCSdSQvx"
+        },
+        {
+          "display_url": "pic.x.com/BywCSdSQvx",
+          "end": 26,
+          "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+          "media_key": "3_2117611247202193408",
+          "start": 3,
+          "url": "https://t.co/BywCSdSQvx"
+        },
+        {
+          "display_url": "pic.x.com/BywCSdSQvx",
+          "end": 26,
+          "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+          "media_key": "3_2117611247223115776",
+          "start": 3,
+          "url": "https://t.co/BywCSdSQvx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117611283063382040",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117611247231553537"
+      },
+      {
+        "media_key": "3_2117611247206297600"
+      },
+      {
+        "media_key": "3_2117611247202193408"
+      },
+      {
+        "media_key": "3_2117611247223115776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "入狱 https://t.co/BywCSdSQvx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117611247231553537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNENbOb0AE4bnm.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117611247206297600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNENbIacAAhFpF.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117611247202193408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNENbHb0AAwfNl.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117611247223115776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNENbMbEAAp-Gh.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117611247231553537",
+            "3_2117611247206297600",
+            "3_2117611247202193408",
+            "3_2117611247223115776"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2117611283063382040",
+        "created_at": "2026-11-03T13:34:07.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:34:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117611283063382040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BywCSdSQvx",
+              "end": 26,
+              "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+              "media_key": "3_2117611247231553537",
+              "start": 3,
+              "url": "https://t.co/BywCSdSQvx"
+            },
+            {
+              "display_url": "pic.x.com/BywCSdSQvx",
+              "end": 26,
+              "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+              "media_key": "3_2117611247206297600",
+              "start": 3,
+              "url": "https://t.co/BywCSdSQvx"
+            },
+            {
+              "display_url": "pic.x.com/BywCSdSQvx",
+              "end": 26,
+              "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+              "media_key": "3_2117611247202193408",
+              "start": 3,
+              "url": "https://t.co/BywCSdSQvx"
+            },
+            {
+              "display_url": "pic.x.com/BywCSdSQvx",
+              "end": 26,
+              "expanded_url": "https://x.com/pulinnaa/status/2117611283063382040/photo/1",
+              "media_key": "3_2117611247223115776",
+              "start": 3,
+              "url": "https://t.co/BywCSdSQvx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117611283063382040",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117611247231553537"
+          },
+          {
+            "media_key": "3_2117611247206297600"
+          },
+          {
+            "media_key": "3_2117611247202193408"
+          },
+          {
+            "media_key": "3_2117611247223115776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "入狱 https://t.co/BywCSdSQvx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2117611283063382040",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1372,
+          "following_count": 232,
+          "like_count": 4105,
+          "listed_count": 2,
+          "media_count": 545,
+          "tweet_count": 3419
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

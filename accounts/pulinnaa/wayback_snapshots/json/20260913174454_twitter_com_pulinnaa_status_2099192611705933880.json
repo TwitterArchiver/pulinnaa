@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2099192611705933880",
+    "created_at": "2026-09-13T17:44:54.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T18:44:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2099192611705933880"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/storeplott/sta…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/storeplott/status/2098607547359863150",
+          "start": 31,
+          "url": "https://t.co/Q0cF3J3IBQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099192611705933880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098607547359863150",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我操官方终于出了点实用的但是感觉我买了这个碗也不舍得用好纠结 https://t.co/Q0cF3J3IBQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2098605127833878528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HR--PrBaAAAu3-N.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2099192611705933880",
+        "created_at": "2026-09-13T17:44:54.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T18:44:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099192611705933880"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/storeplott/sta…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/storeplott/status/2098607547359863150",
+              "start": 31,
+              "url": "https://t.co/Q0cF3J3IBQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099192611705933880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098607547359863150",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我操官方终于出了点实用的但是感觉我买了这个碗也不舍得用好纠结 https://t.co/Q0cF3J3IBQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098605127833878528"
+          ]
+        },
+        "author_id": "1320555681661865985",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2098607547359863150",
+        "created_at": "2026-09-12T03:00:04.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T04:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098607547359863150"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 35,
+              "tag": "多々光"
+            },
+            {
+              "end": 47,
+              "start": 43,
+              "tag": "鈴木恋"
+            },
+            {
+              "end": 151,
+              "start": 140,
+              "tag": "多々光生誕祭2026"
+            },
+            {
+              "end": 156,
+              "start": 152,
+              "tag": "パラ高"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Plott公式オンラインショップ。 「テイコウペンギン」をはじめとした、 Plottで人気のキャラクターたちの新作アイテムが続々登場！ Plottにとっては、グッズもファンの皆さんとの大事なコミュニケーション。 よりキャラクターを好きになってもらえるもの、 よりPlottを好きになってもらえるものにこだわっています。 その一つが、日常に温度を。 ぜひあなたのお気に入りを見つけてください。",
+              "display_url": "plott.store/collections/pa…",
+              "end": 122,
+              "expanded_url": "https://plott.store/collections/parako-tadahikaru-bd2026",
+              "images": [
+                {
+                  "height": 1080,
+                  "url": "https://pbs.twimg.com/news_img/2098607594197651458/eUqiLJjm?format=jpg&name=orig",
+                  "width": 1920
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2098607594197651458/eUqiLJjm?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 99,
+              "status": 200,
+              "title": "私立パラの丸高校 多々光誕生日2026",
+              "unwound_url": "https://plott.store/collections/parako-tadahikaru-bd2026",
+              "url": "https://t.co/r1bpA3gFss"
+            },
+            {
+              "display_url": "pic.x.com/5fYYeuvpII",
+              "end": 180,
+              "expanded_url": "https://x.com/StorePlott/status/2098607547359863150/photo/1",
+              "media_key": "3_2098605127833878528",
+              "start": 157,
+              "url": "https://t.co/5fYYeuvpII"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098607547359863150",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2098605127833878528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 17305,
+          "like_count": 1005,
+          "quote_count": 39,
+          "reply_count": 2,
+          "retweet_count": 171
+        },
+        "reply_settings": "everyone",
+        "text": "🎉🎂Happy Birthday 多々光🎂🎉\n\n本日、9月12日は\n #多々光（CV：#鈴木恋） \nの誕生日です！🎉\n\n誕生日を記念した、特別なグッズが受注開始！\n是非一緒にお祝いしてください！\n\nhttps://t.co/r1bpA3gFss\n発送時期：2026年12月上旬頃\n#多々光生誕祭2026 #パラ高 https://t.co/5fYYeuvpII"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2099192611705933880",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091859782437421057/U2KBO197_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1256,
+          "following_count": 210,
+          "like_count": 4073,
+          "listed_count": 2,
+          "media_count": 495,
+          "tweet_count": 3139
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-26T02:39:50.000Z",
+        "description": "Plottオリジナル商品に関する情報や、最新情報をアナウンス📣\n※こちらのアカウントから個別返信は行っておりません\n【お問い合わせ：store@plott.tokyo】",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "plott.store",
+                "end": 23,
+                "expanded_url": "https://plott.store/",
+                "start": 0,
+                "url": "https://t.co/FUPupP6v3R"
+              }
+            ]
+          }
+        },
+        "id": "1320555681661865985",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099070386986156169",
+        "name": "Plott Store",
+        "pinned_tweet_id": "2064640390419157406",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1320555681661865985/1785639835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1443121781548589060/mKMCRWtk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9043,
+          "following_count": 39,
+          "like_count": 1304,
+          "listed_count": 33,
+          "media_count": 297,
+          "tweet_count": 1140
+        },
+        "url": "https://t.co/FUPupP6v3R",
+        "username": "StorePlott",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

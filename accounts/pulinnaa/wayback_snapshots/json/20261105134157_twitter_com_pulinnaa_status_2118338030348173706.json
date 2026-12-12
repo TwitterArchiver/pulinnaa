@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2118165723067666445",
+    "created_at": "2026-11-05T13:41:57.000Z",
+    "display_text_range": [
+      24,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:41:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118338030348173706"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1133938939184726016",
+          "start": 0,
+          "username": "jxmo1141"
+        },
+        {
+          "end": 23,
+          "id": "1797143402347479040",
+          "start": 10,
+          "username": "reisenuinab4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118338030348173706",
+    "in_reply_to_user_id": "1133938939184726016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118165723067666445",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jxmo1141 @reisenuinab4 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2118165723067666445",
+        "created_at": "2026-11-05T13:41:57.000Z",
+        "display_text_range": [
+          24,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:41:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118338030348173706"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1133938939184726016",
+              "start": 0,
+              "username": "jxmo1141"
+            },
+            {
+              "end": 23,
+              "id": "1797143402347479040",
+              "start": 10,
+              "username": "reisenuinab4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118338030348173706",
+        "in_reply_to_user_id": "1133938939184726016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118165723067666445",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jxmo1141 @reisenuinab4 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1133938939184726016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596161376261",
+              "name": "Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597017083904",
+              "name": "QSR - Dining"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026414829",
+              "name": "KFC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026414829",
+              "name": "KFC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "description": "Fast food",
+              "id": "847865239886417922",
+              "name": "Fast food Restaurants"
+            }
+          }
+        ],
+        "conversation_id": "2118165723067666445",
+        "created_at": "2026-11-05T02:17:16.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T03:17:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118165723067666445"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118165723067666445",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "准备了一天的抽奖终于来到啦！！！\n有以下商品喵：\n小猫霉豆腐（灰）（40r）\n小猫霉豆腐（白）（40r）\nDQ的甜点券 X3    （20r）\nkfc v y 50  X1        （50r）\n一个六个哇，条件就是点赞关注评论喵！\n以上都是可以兑现成现金的哇（参考括号中）\nDQ的券如果配送的话会有额外的配送费要注意一下\n就是这样，然后介墨看看哦，这周日让grok开吧！！！\n最后谢谢大家，希望往后也可以交到很多新朋友！！！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2987,
+          "like_count": 122,
+          "quote_count": 1,
+          "reply_count": 98,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "准备了一天的抽奖终于来到啦！！！\n有以下商品喵：\n小猫霉豆腐（灰）（40r）\n小猫霉豆腐（白）（40r）\nDQ的甜点券 X3    （20r）\nkfc v y 50  X1        （50r）\n一个六个哇，条件就是点赞关注评论喵！\n以上都是可以兑现成现金的哇（参考括号中）\nDQ的券如果配送的话会有额外的配送费要注意一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2118338030348173706",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1380,
+          "following_count": 236,
+          "like_count": 4111,
+          "listed_count": 2,
+          "media_count": 547,
+          "tweet_count": 3437
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-30T03:31:25.000Z",
+        "description": "👋嗨！这里是介墨！！！\n介于黑白之间，做自己精致的灰！！！\n一般是日常、幻想、一些碎碎念和不方便让现生朋友知道的真心话，然后会有一部分负能量的帖子对不起。\n希望可以多聊聊天交朋友哇！也可以小窗私聊我呀！",
+        "id": "1133938939184726016",
+        "is_identity_verified": false,
+        "location": "希望是你心里",
+        "most_recent_tweet_id": "2118327735533949145",
+        "name": "没有蓝莓也没有酒",
+        "pinned_tweet_id": "2117306428201558153",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1133938939184726016/1781012692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118306146373234688/lA9Ia9uM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 703,
+          "following_count": 719,
+          "like_count": 4338,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 1570
+        },
+        "url": "",
+        "username": "jxmo1141",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-02T05:49:33.000Z",
+        "description": "我推：佐藤日向",
+        "id": "1797143402347479040",
+        "is_identity_verified": false,
+        "location": "红金路102号",
+        "most_recent_tweet_id": "2118337606618681707",
+        "name": "优昙华U·1n4bA",
+        "pinned_tweet_id": "2118159507151093885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797143402347479040/1793438706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116459221567057920/uKShKrcr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1015,
+          "following_count": 958,
+          "like_count": 10663,
+          "listed_count": 3,
+          "media_count": 506,
+          "tweet_count": 3258
+        },
+        "url": "",
+        "username": "reisenuinab4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

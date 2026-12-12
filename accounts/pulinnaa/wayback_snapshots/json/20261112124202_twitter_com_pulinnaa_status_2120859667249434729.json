@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2120783445051981904",
+    "created_at": "2026-11-12T12:42:02.000Z",
+    "display_text_range": [
+      30,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:42:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120859667249434729"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2086520886773915648",
+          "start": 0,
+          "username": "Crossroad96102"
+        },
+        {
+          "end": 29,
+          "id": "2092680299796905984",
+          "start": 16,
+          "username": "xiaozhi_0801"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120859667249434729",
+    "in_reply_to_user_id": "2086520886773915648",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120783445051981904",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Crossroad96102 @xiaozhi_0801 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2120783426194395136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6JSivaUAAEvmq.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2120783445051981904",
+        "created_at": "2026-11-12T12:42:02.000Z",
+        "display_text_range": [
+          30,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:42:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120859667249434729"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2086520886773915648",
+              "start": 0,
+              "username": "Crossroad96102"
+            },
+            {
+              "end": 29,
+              "id": "2092680299796905984",
+              "start": 16,
+              "username": "xiaozhi_0801"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120859667249434729",
+        "in_reply_to_user_id": "2086520886773915648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120783445051981904",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Crossroad96102 @xiaozhi_0801 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120783426194395136"
+          ]
+        },
+        "author_id": "2086520886773915648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120783445051981904",
+        "created_at": "2026-11-12T07:39:10.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:39:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120783445051981904"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcXuAbpT8E",
+              "end": 79,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783445051981904/photo/1",
+              "media_key": "3_2120783426194395136",
+              "start": 56,
+              "url": "https://t.co/LcXuAbpT8E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120783445051981904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120783426194395136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2313,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "付邮送两个人各一盒愈美\n前提是转发这条和我主页门槛的那一条帖子 后天随机数开\n\n感谢各位了 我只是想活下去呜呜 https://t.co/LcXuAbpT8E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2120859674266513900",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1389,
+          "following_count": 252,
+          "like_count": 4086,
+          "listed_count": 2,
+          "media_count": 553,
+          "tweet_count": 3504
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T18:40:29.000Z",
+        "description": "第三世 随缘巡回互关\n可以叫我岚/09/异性恋/lgbt 友好🌈\nbd 确诊/💊🈹🚬/jiraikei/\n喜欢可爱的人 回直 fo 喜欢的 oder",
+        "id": "2086520886773915648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120855055272439837",
+        "name": "ShizukI1iiii",
+        "pinned_tweet_id": "2120557970526548310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086520886773915648/1793041084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120473160378413056/Ng3dBoB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 409,
+          "following_count": 105,
+          "like_count": 21,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 64
+        },
+        "url": "",
+        "username": "Crossroad96102",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@89_ZzzHhhIii_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "89_ZzzHhhIii_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2118900326619390261/nay35KP8ZI",
+                "start": 0,
+                "url": "https://t.co/kWIQFwPQMR"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "牆內聯繫請過🚪5.2",
+        "most_recent_tweet_id": "2120839991899398272",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2118179557354385758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 547,
+          "following_count": 261,
+          "like_count": 2016,
+          "listed_count": 1,
+          "media_count": 88,
+          "tweet_count": 1551
+        },
+        "url": "https://t.co/kWIQFwPQMR",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

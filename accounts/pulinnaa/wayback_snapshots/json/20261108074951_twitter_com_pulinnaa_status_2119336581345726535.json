@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2119316555838406933",
+    "created_at": "2026-11-08T07:49:51.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:49:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119336581345726535"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2108281312553689088",
+          "start": 0,
+          "username": "tingyusheng01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119336581345726535",
+    "in_reply_to_user_id": "2108281312553689088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119316555838406933",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tingyusheng01 蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1041,
+        "media_key": "3_2119316546728464385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWlTK65bkAE1jmX.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2119316555838406933",
+        "created_at": "2026-11-08T07:49:51.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:49:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119336581345726535"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2108281312553689088",
+              "start": 0,
+              "username": "tingyusheng01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119336581345726535",
+        "in_reply_to_user_id": "2108281312553689088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119316555838406933",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tingyusheng01 蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119316546728464385"
+          ]
+        },
+        "author_id": "2108281312553689088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2119316555838406933",
+        "created_at": "2026-11-08T06:30:16.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T07:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119316555838406933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YzcvqKwGy5",
+              "end": 55,
+              "expanded_url": "https://x.com/tingyusheng01/status/2119316555838406933/photo/1",
+              "media_key": "3_2119316546728464385",
+              "start": 32,
+              "url": "https://t.co/YzcvqKwGy5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119316555838406933",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119316546728464385"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 705,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 35,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "抽一个这个吧，冬天快乐，折五十五，我评论区随机选，晚上十二点开 https://t.co/YzcvqKwGy5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2119336581345726535",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1378,
+          "following_count": 238,
+          "like_count": 4118,
+          "listed_count": 2,
+          "media_count": 550,
+          "tweet_count": 3451
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T19:41:01.000Z",
+        "description": "我拥有完美自由",
+        "id": "2108281312553689088",
+        "is_identity_verified": false,
+        "location": "不重逢",
+        "most_recent_tweet_id": "2119332007083942225",
+        "name": "听雨声",
+        "pinned_tweet_id": "2117235693852533134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108281312553689088/1793093396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118362143955521536/rgGtXLT9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 555,
+          "following_count": 190,
+          "like_count": 5924,
+          "listed_count": 0,
+          "media_count": 349,
+          "tweet_count": 5455
+        },
+        "url": "",
+        "username": "tingyusheng01",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

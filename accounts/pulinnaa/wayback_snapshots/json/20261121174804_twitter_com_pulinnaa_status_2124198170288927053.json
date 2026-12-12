@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124198162240040960",
+        "3_2124198162223308800"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "conversation_id": "2124198170288927053",
+    "created_at": "2026-11-21T17:48:04.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:48:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124198170288927053"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 58,
+          "start": 54,
+          "tag": "病み垢"
+        },
+        {
+          "end": 67,
+          "start": 61,
+          "tag": "病み垢女子"
+        },
+        {
+          "end": 73,
+          "start": 68,
+          "tag": "友達募集"
+        },
+        {
+          "end": 88,
+          "start": 74,
+          "tag": "自撮り界隈さんと繋がりたい"
+        },
+        {
+          "end": 93,
+          "start": 89,
+          "tag": "雰囲気"
+        },
+        {
+          "end": 100,
+          "start": 94,
+          "tag": "ネッ友募集"
+        },
+        {
+          "end": 107,
+          "start": 101,
+          "tag": "地雷系女子"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Omc9wIe2Yt",
+          "end": 131,
+          "expanded_url": "https://x.com/pulinnaa/status/2124198170288927053/photo/1",
+          "media_key": "3_2124198162240040960",
+          "start": 108,
+          "url": "https://t.co/Omc9wIe2Yt"
+        },
+        {
+          "display_url": "pic.x.com/Omc9wIe2Yt",
+          "end": 131,
+          "expanded_url": "https://x.com/pulinnaa/status/2124198170288927053/photo/2",
+          "media_key": "3_2124198162223308800",
+          "start": 108,
+          "url": "https://t.co/Omc9wIe2Yt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124198170288927053",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124198162240040960"
+      },
+      {
+        "media_key": "3_2124198162223308800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "new tag🏷️\n\n08｜砂糖｜病み｜ﾘｽｶ\n\nお友達ください (ദ്ദി⩌𖥦⩌)\n♡or↺でお迎え❕\n\n#病み垢   #病み垢女子 #友達募集\n#自撮り界隈さんと繋がりたい\n#雰囲気 #ネッ友募集 #地雷系女子 https://t.co/Omc9wIe2Yt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124198162240040960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqq-Vza8AAY8RO.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2124198162223308800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqq-VvboAAOM-P.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124198162240040960",
+            "3_2124198162223308800"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "conversation_id": "2124198170288927053",
+        "created_at": "2026-11-21T17:48:04.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:48:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124198170288927053"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 58,
+              "start": 54,
+              "tag": "病み垢"
+            },
+            {
+              "end": 67,
+              "start": 61,
+              "tag": "病み垢女子"
+            },
+            {
+              "end": 73,
+              "start": 68,
+              "tag": "友達募集"
+            },
+            {
+              "end": 88,
+              "start": 74,
+              "tag": "自撮り界隈さんと繋がりたい"
+            },
+            {
+              "end": 93,
+              "start": 89,
+              "tag": "雰囲気"
+            },
+            {
+              "end": 100,
+              "start": 94,
+              "tag": "ネッ友募集"
+            },
+            {
+              "end": 107,
+              "start": 101,
+              "tag": "地雷系女子"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Omc9wIe2Yt",
+              "end": 131,
+              "expanded_url": "https://x.com/pulinnaa/status/2124198170288927053/photo/1",
+              "media_key": "3_2124198162240040960",
+              "start": 108,
+              "url": "https://t.co/Omc9wIe2Yt"
+            },
+            {
+              "display_url": "pic.x.com/Omc9wIe2Yt",
+              "end": 131,
+              "expanded_url": "https://x.com/pulinnaa/status/2124198170288927053/photo/2",
+              "media_key": "3_2124198162223308800",
+              "start": 108,
+              "url": "https://t.co/Omc9wIe2Yt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124198170288927053",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124198162240040960"
+          },
+          {
+            "media_key": "3_2124198162223308800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "new tag🏷️\n\n08｜砂糖｜病み｜ﾘｽｶ\n\nお友達ください (ദ്ദി⩌𖥦⩌)\n♡or↺でお迎え❕\n\n#病み垢   #病み垢女子 #友達募集\n#自撮り界隈さんと繋がりたい\n#雰囲気 #ネッ友募集 #地雷系女子 https://t.co/Omc9wIe2Yt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2124198170288927053",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1405,
+          "following_count": 257,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 547,
+          "tweet_count": 3472
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "1856020078707499472",
+    "created_at": "2024-11-11T17:04:04.000Z",
+    "edit_controls": {
+      "editable_until": "2024-11-11T18:04:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1856020078707499472"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1758104433282420736",
+          "start": 3,
+          "username": "KA0R1_TuT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1856020078707499472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "1853114864622846419",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KA0R1_TuT: 一条新置顶\n小薰｜08高中生\n\n赚钱治病不想让妈妈担心\n因为还在上学所以回复不及时请原谅我🥲\n\n问坐标20\n🚪88纯绿陪聊+朋友圈开放\n🚪158半绿陪聊+朋友圈开放+不定时掉落擦边照\n门槛可收口令红包/赞赏码\n具体请看p2\n\n女孩互fo互转请私信૮…"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [1856020078707499472].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "1856020078707499472",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "1856020078707499472"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1853114850601492480",
+            "3_1853114851067039744",
+            "3_1853114855986995200"
+          ]
+        },
+        "author_id": "1758104433282420736",
+        "conversation_id": "1853114864622846419",
+        "created_at": "2024-11-03T16:39:47.000Z",
+        "edit_controls": {
+          "editable_until": "2024-11-03T17:39:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1853114864622846419"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gBvB6KegJ0",
+              "end": 159,
+              "expanded_url": "https://x.com/KA0R1_TuT/status/1853114864622846419/photo/1",
+              "media_key": "3_1853114850601492480",
+              "start": 136,
+              "url": "https://t.co/gBvB6KegJ0"
+            },
+            {
+              "display_url": "pic.x.com/gBvB6KegJ0",
+              "end": 159,
+              "expanded_url": "https://x.com/KA0R1_TuT/status/1853114864622846419/photo/1",
+              "media_key": "3_1853114851067039744",
+              "start": 136,
+              "url": "https://t.co/gBvB6KegJ0"
+            },
+            {
+              "display_url": "pic.x.com/gBvB6KegJ0",
+              "end": 159,
+              "expanded_url": "https://x.com/KA0R1_TuT/status/1853114864622846419/photo/1",
+              "media_key": "3_1853114855986995200",
+              "start": 136,
+              "url": "https://t.co/gBvB6KegJ0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1853114864622846419",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 10620,
+          "like_count": 28,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "一条新置顶\n小薰｜08高中生\n\n赚钱治病不想让妈妈担心\n因为还在上学所以回复不及时请原谅我🥲\n\n问坐标20\n🚪88纯绿陪聊+朋友圈开放\n🚪158半绿陪聊+朋友圈开放+不定时掉落擦边照\n门槛可收口令红包/赞赏码\n具体请看p2\n\n女孩互fo互转请私信૮ ´͈ ᗜ `͈ ა♡ https://t.co/gBvB6KegJ0"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 彼氏います🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 15,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1855170276360663051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854773041978654722/_R1Hokav_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1044,
+          "following_count": 169,
+          "like_count": 3755,
+          "listed_count": 1,
+          "tweet_count": 1068
+        },
+        "username": "pulinnaa",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-15T12:22:25.000Z",
+        "description": "这里小薰｜防丢失@qwndsh",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 8,
+                "username": "qwndsh"
+              }
+            ]
+          }
+        },
+        "id": "1758104433282420736",
+        "location": "只有线上",
+        "name": "痛苦的穷农民126",
+        "pinned_tweet_id": "1853114864622846419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1817627953490198529/I8zE8GUZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3230,
+          "following_count": 412,
+          "like_count": 393,
+          "listed_count": 3,
+          "tweet_count": 1436
+        },
+        "username": "KA0R1_TuT",
+        "verified": false
+      }
+    ]
+  }
+}

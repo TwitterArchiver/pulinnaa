@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2116556961831682489",
+    "created_at": "2026-10-31T15:44:38.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T16:44:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116556961831682489"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/aonvipas/statu…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/aonvipas/status/2116494446007378394",
+          "start": 17,
+          "url": "https://t.co/FHDaY2Pg1o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116556961831682489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116494446007378394",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我越来越看不懂这个人了。算了溺爱 https://t.co/FHDaY2Pg1o"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25445,
+        "height": 3840,
+        "media_key": "13_2116493957161271296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116493957161271296/img/FkVxWExiTNxdR3zd.jpg",
+        "public_metrics": {
+          "view_count": 17043
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116493957161271296/vid/avc1/320x568/mH0szWhm9iiaEUYh.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116493957161271296/vid/avc1/1080x1920/zdx9UlTjh2wVW9i1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116493957161271296/pl/Q-wIacK4BQJbhoKB.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116493957161271296/vid/avc1/480x852/rU7emxAAo7YA4u1q.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116493957161271296/vid/avc1/2160x3840/0DE1VFXuGq3Oi-de.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116493957161271296/vid/avc1/720x1280/XdtJaXGnuIY0-uAY.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2116556961831682489",
+        "created_at": "2026-10-31T15:44:38.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116556961831682489"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aonvipas/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/aonvipas/status/2116494446007378394",
+              "start": 17,
+              "url": "https://t.co/FHDaY2Pg1o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116556961831682489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116494446007378394",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我越来越看不懂这个人了。算了溺爱 https://t.co/FHDaY2Pg1o"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116493957161271296"
+          ]
+        },
+        "author_id": "1438029072060207105",
+        "conversation_id": "2116494446007378394",
+        "created_at": "2026-10-31T11:36:13.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:36:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116494446007378394"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 64,
+              "start": 29,
+              "tag": "FujiiKazePremaWorldTourInKaohsiung"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RXCw96ZxW3",
+              "end": 88,
+              "expanded_url": "https://x.com/AonVipas/status/2116494446007378394/video/1",
+              "media_key": "13_2116493957161271296",
+              "start": 65,
+              "url": "https://t.co/RXCw96ZxW3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116494446007378394",
+        "lang": "th",
+        "media_metadata": [
+          {
+            "media_key": "13_2116493957161271296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 262,
+          "impression_count": 28244,
+          "like_count": 636,
+          "quote_count": 31,
+          "reply_count": 1,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "เกินป๊ายยยย🤪❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥\n#FujiiKazePremaWorldTourInKaohsiung https://t.co/RXCw96ZxW3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2116556961831682489",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 232,
+          "like_count": 4102,
+          "listed_count": 2,
+          "media_count": 539,
+          "tweet_count": 3386
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-15T06:37:36.000Z",
+        "description": "See you again when the wind calls.🍃 #Kazetarian #Thailand ✈️🇹🇭🇯🇵🇲🇾🇵🇭🇭🇰🇹🇼🇬🇧🇫🇷🇨🇭🇮🇳",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 47,
+                "start": 36,
+                "tag": "Kazetarian"
+              },
+              {
+                "end": 57,
+                "start": 48,
+                "tag": "Thailand"
+              }
+            ]
+          }
+        },
+        "id": "1438029072060207105",
+        "is_identity_verified": false,
+        "location": "Bangkok",
+        "most_recent_tweet_id": "2116526076767965266",
+        "name": "AonVipas. オン🍃",
+        "pinned_tweet_id": "1933617585918259536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438029072060207105/1721920826",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1892204709592944640/SWre_U4r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4434,
+          "following_count": 216,
+          "like_count": 20983,
+          "listed_count": 17,
+          "media_count": 1199,
+          "tweet_count": 6721
+        },
+        "url": "",
+        "username": "AonVipas",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

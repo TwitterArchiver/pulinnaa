@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "5G",
+          "id": "1085628093627195392",
+          "name": "5G"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2109048320123695589",
+    "created_at": "2026-10-10T22:27:58.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T23:27:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109048320123695589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1811772776858157061",
+          "start": 3,
+          "username": "hana_chan0000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109048320123695589",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108910417078616438",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hana_chan0000: 橄榄油来做药商了。。！！\n宣传一下我的tg群组，转发+评论参与抽奖\n（均不包邮需要自付邮费👉👈\n一等奖一位-iso2t或者pcpy2t\n二等奖两位-pr原粉一包（多少g我没注意也许5g左右\n三等奖三位-5元小红包\n10月17号截止\nhttp…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2109048320123695589",
+        "created_at": "2026-10-10T22:27:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T23:27:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109048320123695589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1811772776858157061",
+              "start": 3,
+              "username": "hana_chan0000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109048320123695589",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108910417078616438",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hana_chan0000: 橄榄油来做药商了。。！！\n宣传一下我的tg群组，转发+评论参与抽奖\n（均不包邮需要自付邮费👉👈\n一等奖一位-iso2t或者pcpy2t\n二等奖两位-pr原粉一包（多少g我没注意也许5g左右\n三等奖三位-5元小红包\n10月17号截止\nhttp…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811772776858157061",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2108910417078616438",
+        "created_at": "2026-10-10T13:19:59.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T14:19:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108910417078616438"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+TReakHsTdWk5Z…",
+              "end": 139,
+              "expanded_url": "https://t.me/+TReakHsTdWk5ZTQ1",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2108910418559221760/nDj6H50e?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2108910418559221760/nDj6H50e?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 116,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+TReakHsTdWk5ZTQ1",
+              "url": "https://t.co/dvtBi283gC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108910417078616438",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 969,
+          "like_count": 29,
+          "quote_count": 2,
+          "reply_count": 23,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "橄榄油来做药商了。。！！\n宣传一下我的tg群组，转发+评论参与抽奖\n（均不包邮需要自付邮费👉👈\n一等奖一位-iso2t或者pcpy2t\n二等奖两位-pr原粉一包（多少g我没注意也许5g左右\n三等奖三位-5元小红包\n10月17号截止\nhttps://t.co/dvtBi283gC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2109048332928929894",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1328,
+          "following_count": 232,
+          "like_count": 4092,
+          "listed_count": 2,
+          "media_count": 514,
+          "tweet_count": 3273
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T14:41:22.000Z",
+        "description": "ftx/OD/ED/代词随意，LGBTQ友好，药商业务准备中。。\n很温良欢迎和我扩列交友😘😘\n恋人💖： @yangyv_huntun /🕯 @Mercydrugs1  /闺蜜 @noshiro427 /公主殿下 @AllforOverdose",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 52,
+                "username": "yangyv_huntun"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "Mercydrugs1"
+              },
+              {
+                "end": 99,
+                "start": 88,
+                "username": "noshiro427"
+              },
+              {
+                "end": 121,
+                "start": 106,
+                "username": "AllforOverdose"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+TReakHsTdWk5Z…",
+                "end": 23,
+                "expanded_url": "https://t.me/+TReakHsTdWk5ZTQ1",
+                "start": 0,
+                "url": "https://t.co/IxQSOq119W"
+              }
+            ]
+          }
+        },
+        "id": "1811772776858157061",
+        "is_identity_verified": false,
+        "location": "Neptune",
+        "most_recent_tweet_id": "2108910417078616438",
+        "name": "后现代橄榄油",
+        "pinned_tweet_id": "2055229535470367067",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1811772776858157061/1789722052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062789350874890240/plgLA5bj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 210,
+          "like_count": 942,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 264
+        },
+        "url": "https://t.co/IxQSOq119W",
+        "username": "hana_chan0000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2102837640982937825",
+    "created_at": "2026-09-23T19:08:57.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T20:08:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102837640982937825"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 3,
+          "start": 0,
+          "tag": "女高"
+        },
+        {
+          "end": 7,
+          "start": 4,
+          "tag": "上贡"
+        },
+        {
+          "end": 12,
+          "start": 8,
+          "tag": "atm"
+        },
+        {
+          "end": 18,
+          "start": 13,
+          "tag": "女尊男卑"
+        },
+        {
+          "end": 24,
+          "start": 19,
+          "tag": "atm奴"
+        },
+        {
+          "end": 28,
+          "start": 25,
+          "tag": "sm"
+        },
+        {
+          "end": 32,
+          "start": 29,
+          "tag": "男m"
+        },
+        {
+          "end": 36,
+          "start": 33,
+          "tag": "文援"
+        },
+        {
+          "end": 40,
+          "start": 37,
+          "tag": "金主"
+        },
+        {
+          "end": 44,
+          "start": 41,
+          "tag": "报销"
+        },
+        {
+          "end": 50,
+          "start": 45,
+          "tag": "精神小妹"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/pulinnaa/statu…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/pulinnaa/status/2102700264470036531",
+          "start": 51,
+          "url": "https://t.co/MCE5Evynfy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102837640982937825",
+    "lang": "qht",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102700264470036531",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "#女高 #上贡 #atm #女尊男卑 #atm奴 #sm #男m #文援 #金主 #报销 #精神小妹 https://t.co/MCE5Evynfy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1317,
+        "media_key": "3_2102700257205456896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS5KvkvakAAMRlF.jpg",
+        "width": 1279
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2102837640982937825",
+        "created_at": "2026-09-23T19:08:57.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T20:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102837640982937825"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "女高"
+            },
+            {
+              "end": 7,
+              "start": 4,
+              "tag": "上贡"
+            },
+            {
+              "end": 12,
+              "start": 8,
+              "tag": "atm"
+            },
+            {
+              "end": 18,
+              "start": 13,
+              "tag": "女尊男卑"
+            },
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "atm奴"
+            },
+            {
+              "end": 28,
+              "start": 25,
+              "tag": "sm"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "男m"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "文援"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "金主"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "报销"
+            },
+            {
+              "end": 50,
+              "start": 45,
+              "tag": "精神小妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/pulinnaa/statu…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/pulinnaa/status/2102700264470036531",
+              "start": 51,
+              "url": "https://t.co/MCE5Evynfy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102837640982937825",
+        "lang": "qht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102700264470036531",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#女高 #上贡 #atm #女尊男卑 #atm奴 #sm #男m #文援 #金主 #报销 #精神小妹 https://t.co/MCE5Evynfy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102700257205456896"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "conversation_id": "2102700264470036531",
+        "created_at": "2026-09-23T10:03:03.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T11:03:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102700264470036531"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "女高"
+            },
+            {
+              "end": 25,
+              "start": 22,
+              "tag": "上贡"
+            },
+            {
+              "end": 30,
+              "start": 26,
+              "tag": "atm"
+            },
+            {
+              "end": 36,
+              "start": 31,
+              "tag": "女尊男卑"
+            },
+            {
+              "end": 42,
+              "start": 37,
+              "tag": "atm奴"
+            },
+            {
+              "end": 46,
+              "start": 43,
+              "tag": "sm"
+            },
+            {
+              "end": 50,
+              "start": 47,
+              "tag": "男m"
+            },
+            {
+              "end": 54,
+              "start": 51,
+              "tag": "文援"
+            },
+            {
+              "end": 58,
+              "start": 55,
+              "tag": "金主"
+            },
+            {
+              "end": 62,
+              "start": 59,
+              "tag": "报销"
+            },
+            {
+              "end": 68,
+              "start": 63,
+              "tag": "精神小妹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgTwz6R33x",
+              "end": 92,
+              "expanded_url": "https://x.com/pulinnaa/status/2102700264470036531/photo/1",
+              "media_key": "3_2102700257205456896",
+              "start": 69,
+              "url": "https://t.co/rgTwz6R33x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102700264470036531",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102700257205456896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 481,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "收atm奴。听话的自己带口令红包来。#女高 #上贡 #atm #女尊男卑 #atm奴 #sm #男m #文援 #金主 #报销 #精神小妹 https://t.co/rgTwz6R33x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2102837640982937825",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1292,
+          "following_count": 216,
+          "like_count": 4083,
+          "listed_count": 2,
+          "media_count": 504,
+          "tweet_count": 3195
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

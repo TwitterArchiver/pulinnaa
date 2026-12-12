@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2124428169302384892",
+    "created_at": "2026-11-22T10:30:08.000Z",
+    "display_text_range": [
+      7,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T11:30:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124450349092409421"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "939377728284868608",
+          "start": 0,
+          "username": "uqcf_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124450349092409421",
+    "in_reply_to_user_id": "939377728284868608",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124444749486788747",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uqcf_ 中国のコンカフェ！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2124428169302384892",
+        "created_at": "2026-11-22T10:30:08.000Z",
+        "display_text_range": [
+          7,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:30:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124450349092409421"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "939377728284868608",
+              "start": 0,
+              "username": "uqcf_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124450349092409421",
+        "in_reply_to_user_id": "939377728284868608",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124444749486788747",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uqcf_ 中国のコンカフェ！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "939377728284868608",
+        "conversation_id": "2124428169302384892",
+        "created_at": "2026-11-22T10:07:53.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:07:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124444749486788747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124444749486788747",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124428169302384892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa なんのバイト？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2124450349092409421",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1415,
+          "following_count": 257,
+          "like_count": 4082,
+          "listed_count": 2,
+          "media_count": 543,
+          "tweet_count": 3370
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-09T06:14:38.000Z",
+        "description": "#面白い 24歳、学生です。",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 4,
+                "start": 0,
+                "tag": "面白い"
+              }
+            ]
+          }
+        },
+        "id": "939377728284868608",
+        "is_identity_verified": false,
+        "location": "for iPhone",
+        "most_recent_tweet_id": "2124449418674081914",
+        "name": "天碧",
+        "pinned_tweet_id": "2074103601530823035",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/939377728284868608/1790785236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011297470207442946/OZaSgZRv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5817,
+          "following_count": 560,
+          "like_count": 79870,
+          "listed_count": 11,
+          "media_count": 381,
+          "tweet_count": 34595
+        },
+        "url": "",
+        "username": "uqcf_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

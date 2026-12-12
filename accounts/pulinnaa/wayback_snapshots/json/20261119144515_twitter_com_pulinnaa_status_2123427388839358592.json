@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2123374633328205828",
+    "created_at": "2026-11-19T14:45:15.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:45:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123427388839358592"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1815397405396987904",
+          "start": 0,
+          "username": "HuhuHuhu_zzZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123427388839358592",
+    "in_reply_to_user_id": "1815397405396987904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123374633328205828",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HuhuHuhu_zzZ 恭喜！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2123374623945633792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXe9-GlbsAAVjJ7.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2123374633328205828",
+        "created_at": "2026-11-19T14:45:15.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:45:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123427388839358592"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1815397405396987904",
+              "start": 0,
+              "username": "HuhuHuhu_zzZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123427388839358592",
+        "in_reply_to_user_id": "1815397405396987904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123374633328205828",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HuhuHuhu_zzZ 恭喜！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123374623945633792"
+          ]
+        },
+        "author_id": "1815397405396987904",
+        "conversation_id": "2123374633328205828",
+        "created_at": "2026-11-19T11:15:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:15:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123374633328205828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iWl31GGFFI",
+              "end": 164,
+              "expanded_url": "https://x.com/HuhuHuhu_zzZ/status/2123374633328205828/photo/1",
+              "media_key": "3_2123374623945633792",
+              "start": 141,
+              "url": "https://t.co/iWl31GGFFI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123374633328205828",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123374623945633792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1357,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感谢你们，500fo了！我想的是抽两个人喝杯奶茶，抽奖链接放在评论区，大家可以点进去参与！\n\n然后还打算弄手写举牌？大概就是图片里面这样，内容可以自定义，也可以由我来写。想要举牌的在这个帖子下评论就好，我都会写的！\n\n最后再次感谢所有人！谢谢你们愿意鸟我ദ്ദി˶ｰ̀֊ｰ́ )✧ https://t.co/iWl31GGFFI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2123427388839358592",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1386,
+          "following_count": 256,
+          "like_count": 4087,
+          "listed_count": 2,
+          "media_count": 562,
+          "tweet_count": 3537
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-22T14:44:16.000Z",
+        "description": "",
+        "id": "1815397405396987904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123377369394151919",
+        "name": "呼呼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1815397405396987904/1794589598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121287063547019264/i90T4d8C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 527,
+          "following_count": 7,
+          "like_count": 1794,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 1342
+        },
+        "url": "",
+        "username": "HuhuHuhu_zzZ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

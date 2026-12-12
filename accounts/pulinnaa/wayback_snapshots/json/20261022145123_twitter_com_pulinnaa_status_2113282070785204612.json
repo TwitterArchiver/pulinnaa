@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2113202866538324345",
+    "created_at": "2026-10-22T14:51:23.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T15:51:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113282070785204612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1858868336366678016",
+          "start": 0,
+          "username": "5car1e4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113282070785204612",
+    "in_reply_to_user_id": "1858868336366678016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113234071572951322",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@5car1e4 什么价"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2113202866538324345",
+        "created_at": "2026-10-22T14:51:23.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:51:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113282070785204612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1858868336366678016",
+              "start": 0,
+              "username": "5car1e4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113282070785204612",
+        "in_reply_to_user_id": "1858868336366678016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113234071572951322",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@5car1e4 什么价"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1858868336366678016",
+        "conversation_id": "2113202866538324345",
+        "created_at": "2026-10-22T11:40:39.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T12:40:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113234071572951322"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113234071572951322",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113202866538324345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 我还有美版dxm 你要不要搞点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2113282070785204612",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 239,
+          "like_count": 4098,
+          "listed_count": 2,
+          "media_count": 523,
+          "tweet_count": 3322
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-19T13:42:23.000Z",
+        "description": "少数的人知道该怎么走",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yyyyyyy.info",
+                "end": 23,
+                "expanded_url": "http://yyyyyyy.info",
+                "start": 0,
+                "url": "https://t.co/NTXArsxbIE"
+              }
+            ]
+          }
+        },
+        "id": "1858868336366678016",
+        "is_identity_verified": false,
+        "location": "阿佐特图书馆",
+        "most_recent_tweet_id": "2113234439446970611",
+        "name": "纯白",
+        "pinned_tweet_id": "2039679500376739973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858868336366678016/1774409966",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110666962779140096/6ZTBq7kH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 55,
+          "following_count": 45,
+          "like_count": 981,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 724
+        },
+        "url": "https://t.co/NTXArsxbIE",
+        "username": "5car1e4",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

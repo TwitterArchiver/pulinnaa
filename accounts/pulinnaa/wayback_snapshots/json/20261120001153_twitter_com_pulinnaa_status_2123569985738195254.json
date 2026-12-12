@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123506457534468096"
+      ],
+      "media_source_tweet_id": [
+        "2123506489843126375"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "conversation_id": "2123569985738195254",
+    "created_at": "2026-11-20T00:11:53.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T01:11:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123569985738195254"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1805978078914723840",
+          "start": 3,
+          "username": "DogDie_three"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tbLI5tZ5nN",
+          "end": 104,
+          "expanded_url": "https://x.com/DogDie_three/status/2123506489843126375/photo/1",
+          "media_key": "3_2123506457534468096",
+          "start": 81,
+          "url": "https://t.co/tbLI5tZ5nN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123569985738195254",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123506457534468096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123506489843126375",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DogDie_three: （内含抽奖）抽1盒ymp✖️2，12/24号12:00开奖\n小女孩互fo来！我太咕嘟了，可以互绘打游戏。\n欢迎大家互转互fo https://t.co/tbLI5tZ5nN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1330,
+        "media_key": "3_2123506457534468096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXg130-XEAALp3O.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123506457534468096"
+          ],
+          "media_source_tweet_id": [
+            "2123506489843126375"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "conversation_id": "2123569985738195254",
+        "created_at": "2026-11-20T00:11:53.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123569985738195254"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1805978078914723840",
+              "start": 3,
+              "username": "DogDie_three"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tbLI5tZ5nN",
+              "end": 104,
+              "expanded_url": "https://x.com/DogDie_three/status/2123506489843126375/photo/1",
+              "media_key": "3_2123506457534468096",
+              "start": 81,
+              "url": "https://t.co/tbLI5tZ5nN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123569985738195254",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123506457534468096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123506489843126375",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DogDie_three: （内含抽奖）抽1盒ymp✖️2，12/24号12:00开奖\n小女孩互fo来！我太咕嘟了，可以互绘打游戏。\n欢迎大家互转互fo https://t.co/tbLI5tZ5nN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123506457534468096"
+          ]
+        },
+        "author_id": "1805978078914723840",
+        "conversation_id": "2123506489843126375",
+        "created_at": "2026-11-19T19:59:34.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T20:59:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123506489843126375"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tbLI5tZ5nN",
+              "end": 86,
+              "expanded_url": "https://x.com/DogDie_three/status/2123506489843126375/photo/1",
+              "media_key": "3_2123506457534468096",
+              "start": 63,
+              "url": "https://t.co/tbLI5tZ5nN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123506489843126375",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123506457534468096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 444,
+          "like_count": 19,
+          "quote_count": 2,
+          "reply_count": 13,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "（内含抽奖）抽1盒ymp✖️2，12/24号12:00开奖\n小女孩互fo来！我太咕嘟了，可以互绘打游戏。\n欢迎大家互转互fo https://t.co/tbLI5tZ5nN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2123569999881339224",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 256,
+          "like_count": 4087,
+          "listed_count": 2,
+          "media_count": 563,
+          "tweet_count": 3542
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T14:55:14.000Z",
+        "description": "給我煙，給我藥\n💊 🩸 🎨｜同類互fo",
+        "id": "1805978078914723840",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2123509654462533974",
+        "name": "咽下我的衣冠冢",
+        "pinned_tweet_id": "2123509654462533974",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805978078914723840/1719413972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122500992348659712/0N4rTiC3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 413,
+          "like_count": 4307,
+          "listed_count": 0,
+          "media_count": 204,
+          "tweet_count": 1792
+        },
+        "url": "",
+        "username": "DogDie_three",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

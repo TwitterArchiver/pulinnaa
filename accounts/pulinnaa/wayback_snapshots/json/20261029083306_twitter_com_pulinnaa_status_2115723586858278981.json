@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115723581388894208",
+        "3_2115723581346955264"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2115723586858278981",
+    "created_at": "2026-10-29T08:33:06.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T09:33:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115723586858278981"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Bk0Ef0CItQ",
+          "end": 73,
+          "expanded_url": "https://x.com/pulinnaa/status/2115723586858278981/photo/1",
+          "media_key": "3_2115723581388894208",
+          "start": 50,
+          "url": "https://t.co/Bk0Ef0CItQ"
+        },
+        {
+          "display_url": "pic.x.com/Bk0Ef0CItQ",
+          "end": 73,
+          "expanded_url": "https://x.com/pulinnaa/status/2115723586858278981/photo/1",
+          "media_key": "3_2115723581346955264",
+          "start": 50,
+          "url": "https://t.co/Bk0Ef0CItQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115723586858278981",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115723581388894208"
+      },
+      {
+        "media_key": "3_2115723581346955264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "代入老师感觉这个学生好恐怖。代入hnsk感觉这个老师好恐怖。所以我选择代入我后桌那位军事迷看乐子😂 https://t.co/Bk0Ef0CItQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2115723581388894208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyPYz-aMAAVCxU.jpg",
+        "width": 608
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2115723581346955264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyPYz0aQAA0Txn.jpg",
+        "width": 608
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115723581388894208",
+            "3_2115723581346955264"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115723586858278981",
+        "created_at": "2026-10-29T08:33:06.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:33:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115723586858278981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bk0Ef0CItQ",
+              "end": 73,
+              "expanded_url": "https://x.com/pulinnaa/status/2115723586858278981/photo/1",
+              "media_key": "3_2115723581388894208",
+              "start": 50,
+              "url": "https://t.co/Bk0Ef0CItQ"
+            },
+            {
+              "display_url": "pic.x.com/Bk0Ef0CItQ",
+              "end": 73,
+              "expanded_url": "https://x.com/pulinnaa/status/2115723586858278981/photo/1",
+              "media_key": "3_2115723581346955264",
+              "start": 50,
+              "url": "https://t.co/Bk0Ef0CItQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115723586858278981",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115723581388894208"
+          },
+          {
+            "media_key": "3_2115723581346955264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "代入老师感觉这个学生好恐怖。代入hnsk感觉这个老师好恐怖。所以我选择代入我后桌那位军事迷看乐子😂 https://t.co/Bk0Ef0CItQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115723586858278981",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 230,
+          "like_count": 4103,
+          "listed_count": 2,
+          "media_count": 533,
+          "tweet_count": 3356
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

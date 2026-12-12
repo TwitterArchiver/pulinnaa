@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2120731650061631779",
+    "created_at": "2026-11-12T04:13:21.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T05:13:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120731650061631779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2120576353640841216",
+          "start": 3,
+          "username": "Qrentvv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120731650061631779",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120579532407402861",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Qrentvv: 物质介绍:🎻小提琴曲🎵暂售 40/500mg/t\n内含 150mgpr 以及300mg 的一亩三分 但此次不再为单方防止我掉人头 以及 50mg 解离剂 \n暂售价不变 40/500mg/t \n起效 1h 持效 8-12h 加入新物质后亲测耐药很低 13…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120579514858369025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3P1V0acAEQJo-.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120579514845814784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3P1Vxa4AAMhnQ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2120731650061631779",
+        "created_at": "2026-11-12T04:13:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T05:13:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120731650061631779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2120576353640841216",
+              "start": 3,
+              "username": "Qrentvv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120731650061631779",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120579532407402861",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Qrentvv: 物质介绍:🎻小提琴曲🎵暂售 40/500mg/t\n内含 150mgpr 以及300mg 的一亩三分 但此次不再为单方防止我掉人头 以及 50mg 解离剂 \n暂售价不变 40/500mg/t \n起效 1h 持效 8-12h 加入新物质后亲测耐药很低 13…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120579514858369025",
+            "3_2120579514845814784"
+          ]
+        },
+        "author_id": "2120576353640841216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2120579532407402861",
+        "created_at": "2026-11-11T18:08:53.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:08:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120579532407402861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HYZVEio7s0",
+              "end": 179,
+              "expanded_url": "https://x.com/Qrentvv/status/2120579532407402861/photo/1",
+              "media_key": "3_2120579514858369025",
+              "start": 156,
+              "url": "https://t.co/HYZVEio7s0"
+            },
+            {
+              "display_url": "pic.x.com/HYZVEio7s0",
+              "end": 179,
+              "expanded_url": "https://x.com/Qrentvv/status/2120579532407402861/photo/1",
+              "media_key": "3_2120579514845814784",
+              "start": 156,
+              "url": "https://t.co/HYZVEio7s0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120579532407402861",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120579514858369025"
+          },
+          {
+            "media_key": "3_2120579514845814784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 210,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "物质介绍:🎻小提琴曲🎵暂售 40/500mg/t\n内含 150mgpr 以及300mg 的一亩三分 但此次不再为单方防止我掉人头 以及 50mg 解离剂 \n暂售价不变 40/500mg/t \n起效 1h 持效 8-12h 加入新物质后亲测耐药很低 13 天同一剂量无明显降效\n服用连续一周测试九合一尿检均为阴性 https://t.co/HYZVEio7s0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2120731650061631779",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1390,
+          "following_count": 252,
+          "like_count": 4084,
+          "listed_count": 2,
+          "media_count": 553,
+          "tweet_count": 3500
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T17:56:52.000Z",
+        "description": "💊合成药出售 \n我是 QQ 前世@Qrentw\n18/170/45 无性别 寻回互关中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 16,
+                "username": "Qrentw"
+              }
+            ]
+          }
+        },
+        "id": "2120576353640841216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120599187398304082",
+        "name": "Qren（寻回互关）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120576353640841216/1794419984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120577170158530560/FxmBEeAV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 17,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "Qrentvv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

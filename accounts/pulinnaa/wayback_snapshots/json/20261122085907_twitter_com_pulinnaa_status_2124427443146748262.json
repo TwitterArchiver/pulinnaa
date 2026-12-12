@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2124056342713532823",
+    "created_at": "2026-11-22T08:59:07.000Z",
+    "display_text_range": [
+      17,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T09:59:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124427443146748262"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2114327733241352192",
+          "start": 0,
+          "username": "KurosakiShinori"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124427443146748262",
+    "in_reply_to_user_id": "2114327733241352192",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124236642416538106",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KurosakiShinori 我刚进入训练期啦。团名叫做“kitto”就是きっと的英文！嘿嘿我是水色担～"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2124056342713532823",
+        "created_at": "2026-11-22T08:59:07.000Z",
+        "display_text_range": [
+          17,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:59:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124427443146748262"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2114327733241352192",
+              "start": 0,
+              "username": "KurosakiShinori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124427443146748262",
+        "in_reply_to_user_id": "2114327733241352192",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124236642416538106",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KurosakiShinori 我刚进入训练期啦。团名叫做“kitto”就是きっと的英文！嘿嘿我是水色担～"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114327733241352192",
+        "conversation_id": "2124056342713532823",
+        "created_at": "2026-11-21T20:20:56.000Z",
+        "display_text_range": [
+          10,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T21:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124236642416538106"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124236642416538106",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124056342713532823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 诶诶诶还能在推上刷到准dio的说？！！老大老大在哪个团我要推你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2124427443146748262",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1413,
+          "following_count": 257,
+          "like_count": 4080,
+          "listed_count": 2,
+          "media_count": 542,
+          "tweet_count": 3367
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T12:09:05.000Z",
+        "description": "",
+        "id": "2114327733241352192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124422159066161559",
+        "name": "黒崎しの",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116575740510806016/p9IP9Kku_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 76,
+          "like_count": 1455,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 105
+        },
+        "url": "",
+        "username": "KurosakiShinori",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

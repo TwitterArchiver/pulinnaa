@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2106258507473526832",
+    "created_at": "2026-10-03T11:01:05.000Z",
+    "display_text_range": [
+      33,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T12:01:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106338746388111499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1392223750377152516",
+          "start": 0,
+          "username": "FffffNnnnnYyyyy"
+        },
+        {
+          "end": 32,
+          "id": "2059149411007991808",
+          "start": 17,
+          "username": "wndsfefoumxlw6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106338746388111499",
+    "in_reply_to_user_id": "1392223750377152516",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106258507473526832",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FffffNnnnnYyyyy @wndsfefoumxlw6 msk怎么又把我兄弟封了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 707,
+        "media_key": "3_2106258493510717440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTru8L7bEAA0bkp.jpg",
+        "width": 1259
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2106258507473526832",
+        "created_at": "2026-10-03T11:01:05.000Z",
+        "display_text_range": [
+          33,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:01:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106338746388111499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1392223750377152516",
+              "start": 0,
+              "username": "FffffNnnnnYyyyy"
+            },
+            {
+              "end": 32,
+              "id": "2059149411007991808",
+              "start": 17,
+              "username": "wndsfefoumxlw6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106338746388111499",
+        "in_reply_to_user_id": "1392223750377152516",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106258507473526832",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FffffNnnnnYyyyy @wndsfefoumxlw6 msk怎么又把我兄弟封了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106258493510717440"
+          ]
+        },
+        "author_id": "1392223750377152516",
+        "conversation_id": "2106258507473526832",
+        "created_at": "2026-10-03T05:42:15.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T06:42:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106258507473526832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/viEO1oLXoi",
+              "end": 74,
+              "expanded_url": "https://x.com/FffffNnnnnYyyyy/status/2106258507473526832/photo/1",
+              "media_key": "3_2106258493510717440",
+              "start": 51,
+              "url": "https://t.co/viEO1oLXoi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106258507473526832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106258493510717440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 305,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "因为我大号又封了，抽奖转移到本号上😭，评论关注转发此贴抽一个人继续空投「黄灼」，两天后开，祝大家好运 https://t.co/viEO1oLXoi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2106338746388111499",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1325,
+          "following_count": 222,
+          "like_count": 4089,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 3237
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-11T21:03:49.000Z",
+        "description": "杀不死我的，只会让我更加强大\n平等交流社区/药物科普/rc出售，此号为备用 \ntg群：https://t.co/s7ixdS58ql\n频道：https://t.co/OGbUPCCmsA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+gjb2OqUsan1jO…",
+                "end": 66,
+                "expanded_url": "https://t.me/+gjb2OqUsan1jOGNl",
+                "start": 43,
+                "url": "https://t.co/s7ixdS58ql"
+              },
+              {
+                "display_url": "t.me/pingjingluo",
+                "end": 93,
+                "expanded_url": "https://t.me/pingjingluo",
+                "start": 70,
+                "url": "https://t.co/OGbUPCCmsA"
+              }
+            ]
+          }
+        },
+        "id": "1392223750377152516",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106299220835627048",
+        "name": "平静屋",
+        "pinned_tweet_id": "2106258507473526832",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103337723063087105/wGzocPXj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 37,
+          "like_count": 480,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 60
+        },
+        "url": "",
+        "username": "FffffNnnnnYyyyy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T05:48:02.000Z",
+        "description": "mtx/19/寻找人生的意义中……\nrc：@FffffNnnnnYyyyy\n主人：@MercuricCyanide\n自用梯子https://t.co/89bWiflqis",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 21,
+                "username": "FffffNnnnnYyyyy"
+              },
+              {
+                "end": 57,
+                "start": 41,
+                "username": "MercuricCyanide"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "一分机场.com/#/register?cod…",
+                "end": 85,
+                "expanded_url": "https://xn--4gqx1hgtfdmt.com/#/register?code=A0AcLjlJ",
+                "start": 62,
+                "url": "https://t.co/89bWiflqis"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/abbxjss",
+                "end": 23,
+                "expanded_url": "https://t.me/abbxjss",
+                "start": 0,
+                "url": "https://t.co/nSeU2CutUo"
+              }
+            ]
+          }
+        },
+        "id": "2059149411007991808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106333866252484842",
+        "name": "洛",
+        "pinned_tweet_id": "2068301713518559522",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059149411007991808/1780217819",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068983175825768448/d4A3YDEC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1705,
+          "following_count": 344,
+          "like_count": 8957,
+          "listed_count": 3,
+          "media_count": 549,
+          "tweet_count": 4192
+        },
+        "url": "https://t.co/nSeU2CutUo",
+        "username": "wndsfefoumxlw6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

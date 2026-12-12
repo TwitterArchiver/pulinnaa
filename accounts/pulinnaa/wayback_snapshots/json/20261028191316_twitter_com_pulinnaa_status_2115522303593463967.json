@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2115522303593463967",
+    "created_at": "2026-10-28T19:13:16.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T20:13:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115522303593463967"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2071617496344576000",
+          "start": 3,
+          "username": "Qrentw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115522303593463967",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115406232119071100",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Qrentw: 开抽奖啦～\n谢谢大家这段时间来买我的 pr 以及和我互 fo \n🌟普瑞价格依旧 100/30g 包 u\n所有抽奖都不包含 u 费哦 请自理 u➕打包 15r～\n一等奖:原制药 华彩乐章 5t➕pr 原粉 8g \n二等奖:酸奶葡萄 120mg1t➕ pr…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2115522303593463967",
+        "created_at": "2026-10-28T19:13:16.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T20:13:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115522303593463967"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2071617496344576000",
+              "start": 3,
+              "username": "Qrentw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115522303593463967",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115406232119071100",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Qrentw: 开抽奖啦～\n谢谢大家这段时间来买我的 pr 以及和我互 fo \n🌟普瑞价格依旧 100/30g 包 u\n所有抽奖都不包含 u 费哦 请自理 u➕打包 15r～\n一等奖:原制药 华彩乐章 5t➕pr 原粉 8g \n二等奖:酸奶葡萄 120mg1t➕ pr…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071617496344576000",
+        "conversation_id": "2115406232119071100",
+        "created_at": "2026-10-28T11:32:02.000Z",
+        "display_text_range": [
+          0,
+          175
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T12:32:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115406232119071100"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115406232119071100",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 939,
+          "like_count": 52,
+          "quote_count": 1,
+          "reply_count": 44,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "开抽奖啦～\n谢谢大家这段时间来买我的 pr 以及和我互 fo \n🌟普瑞价格依旧 100/30g 包 u\n所有抽奖都不包含 u 费哦 请自理 u➕打包 15r～\n一等奖:原制药 华彩乐章 5t➕pr 原粉 8g \n二等奖:酸奶葡萄 120mg1t➕ pr 原粉8g\n三等奖:奶茶一杯～（免 u 可折现 15）\n抽到下单的加赠小礼品\n🩷转➕赞➕评参与哦～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115522303593463967",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 231,
+          "like_count": 4104,
+          "listed_count": 2,
+          "media_count": 531,
+          "tweet_count": 3349
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-29T15:32:05.000Z",
+        "description": "我是广州 QQ 18/173/48 \n无性别 前世@Qren863748\n🚪只需一个交换唾液的吻 𓏼ᐪ ᵕ ᐪ𓏼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 25,
+                "username": "Qren863748"
+              }
+            ]
+          }
+        },
+        "id": "2071617496344576000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115515029026111831",
+        "name": "Qren（普瑞原粉出售",
+        "pinned_tweet_id": "2112161849072656450",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071617496344576000/1792835361",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098688827930116096/NCax3i7z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157,
+          "following_count": 88,
+          "like_count": 186,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 125
+        },
+        "url": "",
+        "username": "Qrentw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

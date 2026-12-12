@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2125990016782667904",
+    "created_at": "2026-11-27T08:30:38.000Z",
+    "display_text_range": [
+      9,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:30:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126232217404014911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1476425407620476929",
+          "start": 0,
+          "username": "ovoxx36"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126232217404014911",
+    "in_reply_to_user_id": "1476425407620476929",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126197842876248457",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ovoxx36 就是不加糖，基底选椰浆，风味没特别要求，这样热量才六十几大卡，有些人会觉得苦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2125990016782667904",
+        "created_at": "2026-11-27T08:30:38.000Z",
+        "display_text_range": [
+          9,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:30:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126232217404014911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1476425407620476929",
+              "start": 0,
+              "username": "ovoxx36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126232217404014911",
+        "in_reply_to_user_id": "1476425407620476929",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126197842876248457",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ovoxx36 就是不加糖，基底选椰浆，风味没特别要求，这样热量才六十几大卡，有些人会觉得苦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476425407620476929",
+        "conversation_id": "2125990016782667904",
+        "created_at": "2026-11-27T06:14:03.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:14:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126197842876248457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126197842876248457",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125990016782667904",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 求配方"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2126232217404014911",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1412,
+          "following_count": 219,
+          "like_count": 4082,
+          "listed_count": 2,
+          "media_count": 534,
+          "tweet_count": 3235
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-30T05:30:41.000Z",
+        "description": "我是精神病知道了吗？\n我不聊骚，没门槛，纯偷文案的 发偶尔性情发点心里话。\n我是oder 我不保证我说话的真实性\n随便更",
+        "id": "1476425407620476929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126231309043331148",
+        "name": "肥宅命",
+        "pinned_tweet_id": "2125192746139041936",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476425407620476929/1793147880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114157178299064320/M7qM5GPi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 6,
+          "like_count": 16,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 728
+        },
+        "url": "",
+        "username": "ovoxx36",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

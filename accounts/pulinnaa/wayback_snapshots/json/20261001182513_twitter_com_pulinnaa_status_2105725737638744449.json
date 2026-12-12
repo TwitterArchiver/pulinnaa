@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2105725737638744449",
+    "created_at": "2026-10-01T18:25:13.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T19:25:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105725737638744449"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wmtbxsh/status…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/wmtbxsh/status/2105545966510354453",
+          "start": 11,
+          "url": "https://t.co/3aKgzh6vPy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105725737638744449",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105545966510354453",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "吓哭了还好我不爱用套 https://t.co/3aKgzh6vPy"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2105725737638744449",
+        "created_at": "2026-10-01T18:25:13.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T19:25:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105725737638744449"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wmtbxsh/status…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/wmtbxsh/status/2105545966510354453",
+              "start": 11,
+              "url": "https://t.co/3aKgzh6vPy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105725737638744449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105545966510354453",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "吓哭了还好我不爱用套 https://t.co/3aKgzh6vPy"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1223407990713114624",
+        "conversation_id": "2105545966510354453",
+        "created_at": "2026-10-01T06:30:52.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T07:30:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105545966510354453"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105545966510354453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 140,
+          "impression_count": 312617,
+          "like_count": 4692,
+          "quote_count": 18,
+          "reply_count": 320,
+          "retweet_count": 156
+        },
+        "reply_settings": "everyone",
+        "text": "所有人国庆节期间做爱的时候都不允许用冈本的避孕套、这是给鸡巴穿和服，知道了吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2105725737638744449",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1324,
+          "following_count": 221,
+          "like_count": 4087,
+          "listed_count": 2,
+          "media_count": 510,
+          "tweet_count": 3232
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-01T00:49:51.000Z",
+        "description": "读研发疯中💢｜高强度冲浪选手🏄｜想到啥发啥💡｜输出黄色废料🚮&低脂小文案📝｜另一个我@wjtbxsh｜推广自辨❗️｜自用vpn⬇️便宜稳定",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "wjtbxsh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mm.goyesha.com/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://mm.goyesha.com/#/register?code=S4bhb27t",
+                "start": 0,
+                "url": "https://t.co/YSCbC6hQIj"
+              }
+            ]
+          }
+        },
+        "id": "1223407990713114624",
+        "is_identity_verified": false,
+        "location": "0.52km",
+        "most_recent_tweet_id": "2105717369499009340",
+        "name": "我明天不想说话",
+        "pinned_tweet_id": "1950213244938789287",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223407990713114624/1734994703",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012531606020390912/jU4-9qGu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69284,
+          "following_count": 587,
+          "like_count": 7156,
+          "listed_count": 153,
+          "media_count": 789,
+          "tweet_count": 3755
+        },
+        "url": "https://t.co/YSCbC6hQIj",
+        "username": "wmtbxsh",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2130554771295912190",
+    "created_at": "2026-12-09T13:58:02.000Z",
+    "display_text_range": [
+      16,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:58:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130663262362664994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2046493287733932032",
+          "start": 0,
+          "username": "fukafukaaa_614"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130663262362664994",
+    "in_reply_to_user_id": "2046493287733932032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130554771295912190",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fukafukaaa_614 不好意思使用中文回复了！超级可爱！我想交换可以吗？目前还没有做好制品，大概是拼豆那种！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2130554761774850048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFARIYbYAAvAQ6.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2130554771295912190",
+        "created_at": "2026-12-09T13:58:02.000Z",
+        "display_text_range": [
+          16,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:58:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130663262362664994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2046493287733932032",
+              "start": 0,
+              "username": "fukafukaaa_614"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130663262362664994",
+        "in_reply_to_user_id": "2046493287733932032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130554771295912190",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fukafukaaa_614 不好意思使用中文回复了！超级可爱！我想交换可以吗？目前还没有做好制品，大概是拼豆那种！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130554761774850048"
+          ]
+        },
+        "author_id": "2046493287733932032",
+        "conversation_id": "2130554771295912190",
+        "created_at": "2026-12-09T06:46:55.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T07:46:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130554771295912190"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sBIrccJYh7",
+              "end": 116,
+              "expanded_url": "https://x.com/fukafukaaa_614/status/2130554771295912190/photo/1",
+              "media_key": "3_2130554761774850048",
+              "start": 93,
+              "url": "https://t.co/sBIrccJYh7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130554771295912190",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2130554761774850048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2049,
+          "like_count": 101,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "후지이카제 내한 때 갸루카제 증사 나눔합니둥😍 수량은 각 종류별로 64개씩 있어요! 직접 재단하는 거라 조금씩 하자가 있을 수도 있는데…받아주시면 감사하겠습니다…// https://t.co/sBIrccJYh7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2130663262362664994",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1417,
+          "following_count": 217,
+          "like_count": 4091,
+          "listed_count": 2,
+          "media_count": 546,
+          "tweet_count": 3259
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-21T07:37:30.000Z",
+        "description": "죽지않고다시살아돌아왔습니다",
+        "id": "2046493287733932032",
+        "is_identity_verified": false,
+        "location": "인장:@kaze_luv824🫶",
+        "most_recent_tweet_id": "2130634932204748823",
+        "name": "북박 フカ",
+        "pinned_tweet_id": "2046494351896006800",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046493606685679616/yCmaJhf8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205,
+          "following_count": 194,
+          "like_count": 1187,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 675
+        },
+        "url": "",
+        "username": "fukafukaaa_614",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2115803085985759623",
+    "created_at": "2026-10-29T13:49:00.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T14:49:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115803085985759623"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ikarusdrumfrog…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/ikarusdrumfrog/status/2115482672239641082",
+          "start": 11,
+          "url": "https://t.co/tEbDlAXgS8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115803085985759623",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115482672239641082",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "日逼本来就很舒服啊😌 https://t.co/tEbDlAXgS8"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2115803085985759623",
+        "created_at": "2026-10-29T13:49:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T14:49:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115803085985759623"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ikarusdrumfrog…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/ikarusdrumfrog/status/2115482672239641082",
+              "start": 11,
+              "url": "https://t.co/tEbDlAXgS8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115803085985759623",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115482672239641082",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日逼本来就很舒服啊😌 https://t.co/tEbDlAXgS8"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1404168743949942787",
+        "conversation_id": "2115482672239641082",
+        "created_at": "2026-10-28T16:35:47.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:35:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115482672239641082"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115482672239641082",
+        "lang": "de",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 292,
+          "impression_count": 485187,
+          "like_count": 4810,
+          "quote_count": 43,
+          "reply_count": 636,
+          "retweet_count": 149
+        },
+        "reply_settings": "everyone",
+        "text": "Deutscher: Esst ihr Hunde?\nChinese: ficken ficken sex haha\nDeutscher: denkt ihr euer land ist eine Diktatur?\nChinese: ficken vergewaltigung sex sex hahaha\n\nKein wunder, dass die sich so gerne mit den türken gestritten haben. Die sind gesellschaftlich auf dem gleichen Niveau."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115803085985759623",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 231,
+          "like_count": 4102,
+          "listed_count": 2,
+          "media_count": 533,
+          "tweet_count": 3366
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-13T20:08:26.000Z",
+        "description": "Hawaiihemdenthusiast. Ich mag Schlagzeug und Whisky.",
+        "id": "1404168743949942787",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115802696577913272",
+        "name": "WeihnachtlicherWintᛖᚱᛁᚲh",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1404168743949942787/1699477507",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901335771208101889/CYAXndxS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 743,
+          "following_count": 521,
+          "like_count": 216422,
+          "listed_count": 6,
+          "media_count": 222,
+          "tweet_count": 20703
+        },
+        "url": "",
+        "username": "IkarusDrumFrog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

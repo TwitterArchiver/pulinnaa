@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2115017320833901035",
+    "created_at": "2026-10-27T09:46:39.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T10:46:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115017320833901035"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fujiikazestaff…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/fujiikazestaff/status/2115006256121512268",
+          "start": 8,
+          "url": "https://t.co/vLRToKq6Rg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115017320833901035",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115006256121512268",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "絶対に買います https://t.co/vLRToKq6Rg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115006250476072960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVoC-qFbcAAspkd.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2115017320833901035",
+        "created_at": "2026-10-27T09:46:39.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:46:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115017320833901035"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fujiikazestaff…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/fujiikazestaff/status/2115006256121512268",
+              "start": 8,
+              "url": "https://t.co/vLRToKq6Rg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115017320833901035",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115006256121512268",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "絶対に買います https://t.co/vLRToKq6Rg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115006250476072960"
+          ]
+        },
+        "author_id": "1111562353923940352",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1479197225737621507",
+              "name": "Fujii Kaze"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1479197225737621507",
+              "name": "Fujii Kaze"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1479197225737621507",
+              "name": "Fujii Kaze"
+            }
+          }
+        ],
+        "conversation_id": "2115006256121512268",
+        "created_at": "2026-10-27T09:02:41.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:02:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115006256121512268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Fujii Kaze Official Merch Storeは、藤井風のオフィシャルグッズを販売する公式通販サイトです。　",
+              "display_url": "fujiikaze.store.hehnrecords.com",
+              "end": 48,
+              "expanded_url": "https://fujiikaze.store.hehnrecords.com",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2114695119823900672/aMRG9GZl?format=png&name=orig",
+                  "width": 600
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2114695119823900672/aMRG9GZl?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 25,
+              "status": 200,
+              "title": "Fujii Kaze Official Merch Store",
+              "unwound_url": "https://fujiikaze.store.hehnrecords.com",
+              "url": "https://t.co/mLMWvagW8Y"
+            },
+            {
+              "display_url": "pic.x.com/OlvkLTEaqG",
+              "end": 72,
+              "expanded_url": "https://x.com/fujiikazestaff/status/2115006256121512268/photo/1",
+              "media_key": "3_2115006250476072960",
+              "start": 49,
+              "url": "https://t.co/OlvkLTEaqG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115006256121512268",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115006250476072960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 370,
+          "impression_count": 86872,
+          "like_count": 5404,
+          "quote_count": 496,
+          "reply_count": 0,
+          "retweet_count": 838
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "高額転売に心を痛めたWindy©︎が帰ってきた！\nhttps://t.co/mLMWvagW8Y https://t.co/OlvkLTEaqG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2115017320833901035",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 238,
+          "like_count": 4101,
+          "listed_count": 2,
+          "media_count": 527,
+          "tweet_count": 3336
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-29T09:34:51.000Z",
+        "description": "This is Fujii Kaze's staff account. Fujii Kaze 3rd Album ‘Prema'🎧 https://t.co/FEH2bm9Lqb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "fujii-kaze.lnk.to/Prema",
+                "end": 89,
+                "expanded_url": "https://fujii-kaze.lnk.to/Prema",
+                "start": 66,
+                "url": "https://t.co/FEH2bm9Lqb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fujiikaze.com",
+                "end": 23,
+                "expanded_url": "http://fujiikaze.com",
+                "start": 0,
+                "url": "https://t.co/YnfK0Fuq3U"
+              }
+            ]
+          }
+        },
+        "id": "1111562353923940352",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115006256121512268",
+        "name": "Fujii Kaze Staff",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1111562353923940352/1789646632",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933375801564803073/1n4jI73X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 420024,
+          "following_count": 0,
+          "like_count": 5,
+          "listed_count": 1236,
+          "media_count": 652,
+          "tweet_count": 1577
+        },
+        "url": "https://t.co/YnfK0Fuq3U",
+        "username": "fujiikazestaff",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2098807773521907712",
+        "3_2098807773534605312",
+        "3_2098807773547151360",
+        "3_2098807775107440640"
+      ],
+      "media_source_tweet_id": [
+        "2098807783781273721",
+        "2098807783781273721",
+        "2098807783781273721",
+        "2098807783781273721"
+      ]
+    },
+    "author_id": "1780570823063171072",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2099117106960953574",
+    "created_at": "2026-09-13T12:44:52.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T13:44:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099117106960953574"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2098794605223522304",
+          "start": 3,
+          "username": "cigsaferdrug"
+        },
+        {
+          "end": 43,
+          "id": "1536716629505359872",
+          "start": 29,
+          "username": "cigsafterdrug"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NxVDvFNPe1",
+          "end": 108,
+          "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+          "media_key": "3_2098807773521907712",
+          "start": 85,
+          "url": "https://t.co/NxVDvFNPe1"
+        },
+        {
+          "display_url": "pic.x.com/NxVDvFNPe1",
+          "end": 108,
+          "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+          "media_key": "3_2098807773534605312",
+          "start": 85,
+          "url": "https://t.co/NxVDvFNPe1"
+        },
+        {
+          "display_url": "pic.x.com/NxVDvFNPe1",
+          "end": 108,
+          "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+          "media_key": "3_2098807773547151360",
+          "start": 85,
+          "url": "https://t.co/NxVDvFNPe1"
+        },
+        {
+          "display_url": "pic.x.com/NxVDvFNPe1",
+          "end": 108,
+          "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+          "media_key": "3_2098807775107440640",
+          "start": 85,
+          "url": "https://t.co/NxVDvFNPe1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099117106960953574",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2098807773521907712"
+      },
+      {
+        "media_key": "3_2098807773534605312"
+      },
+      {
+        "media_key": "3_2098807773547151360"
+      },
+      {
+        "media_key": "3_2098807775107440640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098807783781273721",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cigsaferdrug: 你好，我是小迴\n一代目@cigsafterdrug 坠机了 \n想找回互关求帮转…\n是毒虫烟鬼酒鬼餐券妹 希望跟更多同类互关！🥹❤️💧 https://t.co/NxVDvFNPe1"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [cigsafterdrug].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "cigsafterdrug",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "cigsafterdrug"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2098807773521907712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSB2jNCaEAAHUzN.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1531,
+        "media_key": "3_2098807773534605312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSB2jNFb0AA7Oma.jpg",
+        "width": 2000
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2098807773547151360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSB2jNIbQAAxkWQ.jpg",
+        "width": 1152
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2098807775107440640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSB2jS8bYAAzNdM.jpg",
+        "width": 732
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098807773521907712",
+            "3_2098807773534605312",
+            "3_2098807773547151360",
+            "3_2098807775107440640"
+          ],
+          "media_source_tweet_id": [
+            "2098807783781273721",
+            "2098807783781273721",
+            "2098807783781273721",
+            "2098807783781273721"
+          ]
+        },
+        "author_id": "1780570823063171072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2099117106960953574",
+        "created_at": "2026-09-13T12:44:52.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T13:44:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099117106960953574"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2098794605223522304",
+              "start": 3,
+              "username": "cigsaferdrug"
+            },
+            {
+              "end": 43,
+              "id": "1536716629505359872",
+              "start": 29,
+              "username": "cigsafterdrug"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 108,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807773521907712",
+              "start": 85,
+              "url": "https://t.co/NxVDvFNPe1"
+            },
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 108,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807773534605312",
+              "start": 85,
+              "url": "https://t.co/NxVDvFNPe1"
+            },
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 108,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807773547151360",
+              "start": 85,
+              "url": "https://t.co/NxVDvFNPe1"
+            },
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 108,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807775107440640",
+              "start": 85,
+              "url": "https://t.co/NxVDvFNPe1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099117106960953574",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2098807773521907712"
+          },
+          {
+            "media_key": "3_2098807773534605312"
+          },
+          {
+            "media_key": "3_2098807773547151360"
+          },
+          {
+            "media_key": "3_2098807775107440640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098807783781273721",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cigsaferdrug: 你好，我是小迴\n一代目@cigsafterdrug 坠机了 \n想找回互关求帮转…\n是毒虫烟鬼酒鬼餐券妹 希望跟更多同类互关！🥹❤️💧 https://t.co/NxVDvFNPe1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2098807773521907712",
+            "3_2098807773534605312",
+            "3_2098807773547151360",
+            "3_2098807775107440640"
+          ]
+        },
+        "author_id": "2098794605223522304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2098807783781273721",
+        "created_at": "2026-09-12T16:15:44.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T17:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098807783781273721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 25,
+              "id": "1536716629505359872",
+              "start": 11,
+              "username": "cigsafterdrug"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 90,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807773521907712",
+              "start": 67,
+              "url": "https://t.co/NxVDvFNPe1"
+            },
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 90,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807773534605312",
+              "start": 67,
+              "url": "https://t.co/NxVDvFNPe1"
+            },
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 90,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807773547151360",
+              "start": 67,
+              "url": "https://t.co/NxVDvFNPe1"
+            },
+            {
+              "display_url": "pic.x.com/NxVDvFNPe1",
+              "end": 90,
+              "expanded_url": "https://x.com/cigsaferdrug/status/2098807783781273721/photo/1",
+              "media_key": "3_2098807775107440640",
+              "start": 67,
+              "url": "https://t.co/NxVDvFNPe1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098807783781273721",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2098807773521907712"
+          },
+          {
+            "media_key": "3_2098807773534605312"
+          },
+          {
+            "media_key": "3_2098807773547151360"
+          },
+          {
+            "media_key": "3_2098807775107440640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 497,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "你好，我是小迴\n一代目@cigsafterdrug 坠机了 \n想找回互关求帮转…\n是毒虫烟鬼酒鬼餐券妹 希望跟更多同类互关！🥹❤️💧 https://t.co/NxVDvFNPe1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2099117106960953574",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091859782437421057/U2KBO197_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1256,
+          "following_count": 210,
+          "like_count": 4073,
+          "listed_count": 2,
+          "media_count": 495,
+          "tweet_count": 3139
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T15:27:38.000Z",
+        "description": "可以叫我小迴 任何群體全友好 \n查成分互fo\n前世@cigsafterdrug 互關尋回中\n🚪52/88 互fo不用\n只要幸福就好了，祝你幸福",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 25,
+                "username": "cigsafterdrug"
+              }
+            ]
+          }
+        },
+        "id": "2098794605223522304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2099070641395880414",
+        "name": "urtoolateialreadydied",
+        "pinned_tweet_id": "2098807783781273721",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098794605223522304/1789227039",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098796185112965120/mGi3D7-v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 70,
+          "like_count": 269,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 61
+        },
+        "url": "",
+        "username": "cigsaferdrug",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

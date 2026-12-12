@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2128169740481024377",
+    "created_at": "2026-12-03T00:31:50.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T01:31:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128286048572891285"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1631625866034794496",
+          "start": 0,
+          "username": "Badduyg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128286048572891285",
+    "in_reply_to_user_id": "1631625866034794496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128169740481024377",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Badduyg 生日快乐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2128169740481024377",
+        "created_at": "2026-12-03T00:31:50.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:31:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128286048572891285"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1631625866034794496",
+              "start": 0,
+              "username": "Badduyg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128286048572891285",
+        "in_reply_to_user_id": "1631625866034794496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128169740481024377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Badduyg 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1631625866034794496",
+        "conversation_id": "2128169740481024377",
+        "created_at": "2026-12-02T16:49:40.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:49:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128169740481024377"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128169740481024377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2809,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "祝我生日快樂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2128286048572891285",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1408,
+          "following_count": 216,
+          "like_count": 4085,
+          "listed_count": 2,
+          "media_count": 538,
+          "tweet_count": 3246
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-03T12:02:03.000Z",
+        "description": "死宅/自傷行為/抽象/境界性人格障害/断食ダイエット/汎性愛/OD/糖尿病 @s165005 \n🚪188 288 520 1314",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 38,
+                "username": "s165005"
+              }
+            ]
+          }
+        },
+        "id": "1631625866034794496",
+        "is_identity_verified": false,
+        "location": "右美沙芬",
+        "most_recent_tweet_id": "2128169740481024377",
+        "name": "阿素素是谁？",
+        "pinned_tweet_id": "1949863971835478432",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1631625866034794496/1743011592",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091268194275315712/FQmCZhtO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2719,
+          "following_count": 140,
+          "like_count": 3380,
+          "listed_count": 1,
+          "media_count": 269,
+          "tweet_count": 1655
+        },
+        "url": "",
+        "username": "Badduyg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

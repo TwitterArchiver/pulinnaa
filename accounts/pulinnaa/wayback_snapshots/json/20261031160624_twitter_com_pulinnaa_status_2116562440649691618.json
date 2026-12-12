@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2116562440649691618",
+    "created_at": "2026-10-31T16:06:24.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:06:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116562440649691618"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rich201588/sta…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/rich201588/status/2114141788663664904",
+          "start": 32,
+          "url": "https://t.co/K7ikSE1wlX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116562440649691618",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114141788663664904",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "在墙外第一次刷到咬羊结果证明又是墙内翻来覆去讲过好几次的事🌚❓ https://t.co/K7ikSE1wlX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 70416,
+        "height": 720,
+        "media_key": "13_2114141570207449088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114141570207449088/img/NrjWDNMqOI_tok1p.jpg",
+        "public_metrics": {
+          "view_count": 356797
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114141570207449088/vid/avc1/480x270/oV9vKYCuZXQfe6hq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114141570207449088/vid/avc1/640x360/Sa4gY7RDK-Ao4w16.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114141570207449088/vid/avc1/1280x720/Czl681F3X6_wWFBx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114141570207449088/pl/mLh97XiuKZ704XjW.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2116562440649691618",
+        "created_at": "2026-10-31T16:06:24.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116562440649691618"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rich201588/sta…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/rich201588/status/2114141788663664904",
+              "start": 32,
+              "url": "https://t.co/K7ikSE1wlX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116562440649691618",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114141788663664904",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在墙外第一次刷到咬羊结果证明又是墙内翻来覆去讲过好几次的事🌚❓ https://t.co/K7ikSE1wlX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114141570207449088"
+          ]
+        },
+        "author_id": "3336783988",
+        "conversation_id": "2114141788663664904",
+        "created_at": "2026-10-24T23:47:35.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T00:47:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114141788663664904"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/P2U2Gtzc9f",
+              "end": 49,
+              "expanded_url": "https://x.com/rich201588/status/2114141788663664904/video/1",
+              "media_key": "13_2114141570207449088",
+              "start": 26,
+              "url": "https://t.co/P2U2Gtzc9f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114141788663664904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114141570207449088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 224,
+          "impression_count": 297520,
+          "like_count": 498,
+          "quote_count": 2,
+          "reply_count": 47,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "2014年演员张耀扬被抓真实影像，演艺事业彻底终结 https://t.co/P2U2Gtzc9f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2116562440649691618",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1349,
+          "following_count": 232,
+          "like_count": 4102,
+          "listed_count": 2,
+          "media_count": 539,
+          "tweet_count": 3387
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-20T11:55:19.000Z",
+        "description": "一个亿小目标公司董事长\n一名持续在路上的创业者\n不谈空理论，只讲真实商业实战\n分享创业感悟、企业管理、行业干货\n以诚待人，踏实做事",
+        "id": "3336783988",
+        "is_identity_verified": true,
+        "location": "西安",
+        "most_recent_tweet_id": "2116559897634492801",
+        "name": "一个小目标的董事长 ​​​",
+        "pinned_tweet_id": "2115691233616289981",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3336783988/1792059748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110677620308262913/2CzINDgn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9005,
+          "following_count": 1905,
+          "like_count": 634,
+          "listed_count": 12,
+          "media_count": 1133,
+          "tweet_count": 4951
+        },
+        "url": "",
+        "username": "rich201588",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

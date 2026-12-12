@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2099193621245472947",
+    "created_at": "2026-09-13T17:48:55.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-13T18:48:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2099193621245472947"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jie091999xx/st…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/jie091999xx/status/2098817706913063051",
+          "start": 9,
+          "url": "https://t.co/S6wG5iNVuC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099193621245472947",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2098817706913063051",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接一个这样的老公 https://t.co/S6wG5iNVuC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2099193621245472947",
+        "created_at": "2026-09-13T17:48:55.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T18:48:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2099193621245472947"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jie091999xx/st…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/jie091999xx/status/2098817706913063051",
+              "start": 9,
+              "url": "https://t.co/S6wG5iNVuC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099193621245472947",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2098817706913063051",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接一个这样的老公 https://t.co/S6wG5iNVuC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1485707858180075520",
+        "conversation_id": "2098817706913063051",
+        "created_at": "2026-09-12T16:55:10.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-12T17:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2098817706913063051"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2098817706913063051",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 530,
+          "impression_count": 190357,
+          "like_count": 4102,
+          "quote_count": 101,
+          "reply_count": 471,
+          "retweet_count": 208
+        },
+        "reply_settings": "everyone",
+        "text": "知道吗第一次见你的时候鸡吧就硬了我他妈多想操你你知道吗 你发那骚气朋友圈 我天天对着导 我想要你想要的不得了我想直接插进你的身体一下一下找到你敏感点 我他妈都快疯了宝宝让我好好调教调教你吧我真的爱死你了 想把你的第一次拿走 我不想在对着你照片自慰了我要死了宝宝 我好爱你好想要你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2099193621245472947",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091859782437421057/U2KBO197_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1256,
+          "following_count": 210,
+          "like_count": 4073,
+          "listed_count": 2,
+          "media_count": 495,
+          "tweet_count": 3140
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-24T20:15:47.000Z",
+        "description": "看感觉回复",
+        "id": "1485707858180075520",
+        "is_identity_verified": false,
+        "location": "冰岛",
+        "most_recent_tweet_id": "2098817706913063051",
+        "name": "雾",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1485707858180075520/1748452404",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997750362741395456/lBnNUVhM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3324,
+          "following_count": 101,
+          "like_count": 38,
+          "listed_count": 3,
+          "media_count": 7,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "Jie091999xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

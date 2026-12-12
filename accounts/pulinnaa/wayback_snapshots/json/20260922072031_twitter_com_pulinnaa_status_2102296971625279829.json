@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2102034834717819262",
+    "created_at": "2026-09-22T07:20:31.000Z",
+    "display_text_range": [
+      26,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T08:20:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102296971625279829"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1930781874882060288",
+          "start": 0,
+          "username": "htiny18347"
+        },
+        {
+          "end": 25,
+          "id": "2047687133708599296",
+          "start": 12,
+          "username": "themaniachan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102296971625279829",
+    "in_reply_to_user_id": "1930781874882060288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102249401192272273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@htiny18347 @themaniachan 就是妆土才会显得穿着土啊。这句话好几年前就有了。骗骗别人得了别把自己也骗了。😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2102034834717819262",
+        "created_at": "2026-09-22T07:20:31.000Z",
+        "display_text_range": [
+          26,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T08:20:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102296971625279829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1930781874882060288",
+              "start": 0,
+              "username": "htiny18347"
+            },
+            {
+              "end": 25,
+              "id": "2047687133708599296",
+              "start": 12,
+              "username": "themaniachan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102296971625279829",
+        "in_reply_to_user_id": "1930781874882060288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102249401192272273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@htiny18347 @themaniachan 就是妆土才会显得穿着土啊。这句话好几年前就有了。骗骗别人得了别把自己也骗了。😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1930781874882060288",
+        "conversation_id": "2102034834717819262",
+        "created_at": "2026-09-22T04:11:29.000Z",
+        "display_text_range": [
+          24,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T05:11:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102249401192272273"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            },
+            {
+              "end": 23,
+              "id": "2047687133708599296",
+              "start": 10,
+              "username": "themaniachan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102249401192272273",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102222478571696475",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa @themaniachan 如果妝容是地雷係的，那麼穿什麼服飾都會有地雷的味道，，，不存在什麼土係"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2102296971625279829",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1293,
+          "following_count": 215,
+          "like_count": 4088,
+          "listed_count": 2,
+          "media_count": 502,
+          "tweet_count": 3188
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-06T00:21:33.000Z",
+        "description": "ずっと泣いてる꒦ິ^꒦ິ\nすきな ひと @sumi_sub666",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "sumi_sub666"
+              }
+            ]
+          }
+        },
+        "id": "1930781874882060288",
+        "is_identity_verified": false,
+        "location": "罒ω罒",
+        "most_recent_tweet_id": "2102285379391074750",
+        "name": "aina",
+        "pinned_tweet_id": "2097534759505375256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1930781874882060288/1789969904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102251572696862720/ly41WiZb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 42,
+          "like_count": 3574,
+          "listed_count": 2,
+          "media_count": 4,
+          "tweet_count": 165
+        },
+        "url": "",
+        "username": "htiny18347",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T14:40:45.000Z",
+        "description": "前世：@mania_chan_（Licentious Chirp）\n👋🏻寻回推友中👋🏻\n语言系统支持/Language/Langue：🇨🇳/🇺🇸/🇫🇷\n叫我狂酱就好！全名是雨宫狂爱🥰\n狂酱是赛博空间的小偶像！\n😣双相/💊/🔪🩸/🚬/🍺\n无性别/无性恋ACE\n有信仰✝️新教徒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 3,
+                "username": "mania_chan_"
+              }
+            ]
+          }
+        },
+        "id": "2047687133708599296",
+        "is_identity_verified": false,
+        "location": "Nowhere to go",
+        "most_recent_tweet_id": "2102272641294098691",
+        "name": "狂乱鸣唱mania",
+        "pinned_tweet_id": "2095837897027207466",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047687133708599296/1784398185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100942875668467712/PV1qJ_5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 875,
+          "following_count": 337,
+          "like_count": 2768,
+          "listed_count": 0,
+          "media_count": 354,
+          "tweet_count": 2180
+        },
+        "url": "",
+        "username": "themaniachan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

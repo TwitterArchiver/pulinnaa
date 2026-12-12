@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2123721465182974393",
+    "created_at": "2026-11-20T17:19:57.000Z",
+    "display_text_range": [
+      8,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T18:19:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123828709153267974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2073424808008904704",
+          "start": 0,
+          "username": "kkzo7r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123828709153267974",
+    "in_reply_to_user_id": "2073424808008904704",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123799757730779282",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kkzo7r 我去我去我刚成团来的。然后那个老板不知道抽啥风今天让我们pd把好几个团包括我们的全都换人重新组，非常可怕，我们pd直接怒了。好好笑好无语"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2123721465182974393",
+        "created_at": "2026-11-20T17:19:57.000Z",
+        "display_text_range": [
+          8,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:19:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123828709153267974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2073424808008904704",
+              "start": 0,
+              "username": "kkzo7r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123828709153267974",
+        "in_reply_to_user_id": "2073424808008904704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123799757730779282",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kkzo7r 我去我去我刚成团来的。然后那个老板不知道抽啥风今天让我们pd把好几个团包括我们的全都换人重新组，非常可怕，我们pd直接怒了。好好笑好无语"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2073424808008904704",
+        "conversation_id": "2123721465182974393",
+        "created_at": "2026-11-20T15:24:55.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:24:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123799757730779282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1780570823063171072",
+              "start": 0,
+              "username": "pulinnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123799757730779282",
+        "in_reply_to_user_id": "1780570823063171072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123721465182974393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pulinnaa 卧槽好厉害"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "18↓ DM⭕ 🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2123828709153267974",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "1876823850312196293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1387,
+          "following_count": 257,
+          "like_count": 4087,
+          "listed_count": 2,
+          "media_count": 563,
+          "tweet_count": 3549
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-04T15:14:23.000Z",
+        "description": "",
+        "id": "2073424808008904704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123799757730779282",
+        "name": "kk",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073424808008904704/1783179426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093677621523689472/R80K0wnD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 19,
+          "like_count": 137,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 11
+        },
+        "url": "",
+        "username": "kkzo7r",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
