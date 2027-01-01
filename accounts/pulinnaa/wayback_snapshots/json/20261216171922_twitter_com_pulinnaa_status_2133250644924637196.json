@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1780570823063171072",
+    "conversation_id": "2133250644924637196",
+    "created_at": "2026-12-16T17:19:22.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:19:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133250644924637196"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/marielinn__/st…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/marielinn__/status/2133052619224674702",
+          "start": 7,
+          "url": "https://t.co/UJXyeqdtqU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133250644924637196",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133052619224674702",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想念这个男孩 https://t.co/UJXyeqdtqU"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 35838,
+        "height": 720,
+        "media_key": "13_2133052569585086465",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133052569585086465/img/1yBuY3kKISDXFiIx.jpg",
+        "public_metrics": {
+          "view_count": 6947
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133052569585086465/vid/avc1/480x270/mLelS79yF9oCvQdB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133052569585086465/vid/avc1/640x360/mr0CyxitY1Igc1Ov.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133052569585086465/vid/avc1/1280x720/_bCYBYk7YiwkSgaI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133052569585086465/pl/d7tSgVioJfcHD249.m3u8?v=954"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1780570823063171072",
+        "conversation_id": "2133250644924637196",
+        "created_at": "2026-12-16T17:19:22.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:19:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133250644924637196"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/marielinn__/st…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/marielinn__/status/2133052619224674702",
+              "start": 7,
+              "url": "https://t.co/UJXyeqdtqU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133250644924637196",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133052619224674702",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想念这个男孩 https://t.co/UJXyeqdtqU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133052569585086465"
+          ]
+        },
+        "author_id": "1647781503047434240",
+        "conversation_id": "2133052619224674702",
+        "created_at": "2026-12-16T04:12:29.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:12:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133052619224674702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J2HvhkoCOt",
+              "end": 50,
+              "expanded_url": "https://x.com/marielinn__/status/2133052619224674702/video/1",
+              "media_key": "13_2133052569585086465",
+              "start": 27,
+              "url": "https://t.co/J2HvhkoCOt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133052619224674702",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2133052569585086465"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 198,
+          "impression_count": 19383,
+          "like_count": 631,
+          "quote_count": 17,
+          "reply_count": 1,
+          "retweet_count": 102
+        },
+        "reply_settings": "everyone",
+        "text": "I laughed for 5 minutes😭😭😭 https://t.co/J2HvhkoCOt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-04-17T12:16:40.000Z",
+        "description": "なにもない🗝️@pulinnakk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "pulinnakk"
+              }
+            ]
+          }
+        },
+        "id": "1780570823063171072",
+        "is_identity_verified": false,
+        "location": "さきです",
+        "most_recent_tweet_id": "2133250644924637196",
+        "name": "hahahanasaki",
+        "pinned_tweet_id": "2124198170288927053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1780570823063171072/1722512724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099273250723487744/Q2P9CvaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1437,
+          "following_count": 217,
+          "like_count": 4088,
+          "listed_count": 2,
+          "media_count": 548,
+          "tweet_count": 3271
+        },
+        "url": "",
+        "username": "pulinnaa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-17T01:58:47.000Z",
+        "description": "🎻🎹 || 汉语²⁵\nkazetarian, 槇原敬之, brettybangers🫵",
+        "id": "1647781503047434240",
+        "is_identity_verified": false,
+        "location": "aSEAn",
+        "most_recent_tweet_id": "2133221183713951770",
+        "name": "mary🪐",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647781503047434240/1795602230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125388615375327232/lZSRJFwM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 380,
+          "like_count": 85677,
+          "listed_count": 1,
+          "media_count": 1952,
+          "tweet_count": 39101
+        },
+        "url": "",
+        "username": "marielinn__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
